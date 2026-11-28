@@ -14,20 +14,21 @@ website: "https://newt.foundation/"
 ticker: "NEWT"
 description: "The Newton Protocol is a decentralized infrastructure layer for verifiable onchain automation and secure agent authorization. It enables protocols, DAOs, and users to execute complex actions through verifiable agents, without relying on centralized bots or offchain coordination."
 mis-data-source: "coingecko"
-last_updated: "2026-11-28T15:04:54.000Z"
+last_updated: "2026-11-28T23:22:56.000Z"
+# miscellaneous data source section
 coingecko_id: "newton-protocol"
-current_price: 0.03403111
-market_cap: 7316689
-market_cap_rank: 1291
-fully_diluted_valuation: 34031111
+current_price: 0.03419106
+market_cap: 7350614
+market_cap_rank: 1289
+fully_diluted_valuation: 34188903
 circulating_supply: 215000000.0
 total_supply: 1000000000.0
 max_supply: 1000000000.0
 ath: 0.820552
-ath_change_percentage: -95.85266
+ath_change_percentage: -95.83316
 ath_date: "2025-06-24T06:56:51.000Z"
 atl: 0.03096832
-atl_change_percentage: 9.89009
+atl_change_percentage: 10.40657
 atl_date: "2026-11-21T06:17:20.000Z"
 ---
 

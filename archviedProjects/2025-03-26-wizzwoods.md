@@ -13,21 +13,20 @@ website: "https://hub.wizzwoods.com/"
 ticker: "WIZZ"
 description: "Wizzwoods is the largest and most active gaming ecosystem on Berachain, pioneering cross-chain GameFi with NFTs, sustainable tokenomics, and deep DeFi integration."
 mis-data-source: "coingecko"
-last_updated: "2026-11-28T15:04:54.000Z"
-# miscellaneous data source section
+last_updated: "2026-11-28T22:00:34.000Z"
 coingecko_id: "wizzwoods-token"
-current_price: 8.97e-05
+current_price: 8.48e-05
 market_cap: 0.0
 market_cap_rank: null
-fully_diluted_valuation: 161452
+fully_diluted_valuation: 152642
 circulating_supply: 0.0
 total_supply: 1800000000.0
 max_supply: 1800000000.0
 ath: 0.02913878
-ath_change_percentage: -99.69218
+ath_change_percentage: -99.70898
 ath_date: "2025-03-31T23:10:55.000Z"
 atl: 5.932e-05
-atl_change_percentage: 51.21416
+atl_change_percentage: 42.96235
 atl_date: "2026-07-01T01:18:10.000Z"
 ---
 

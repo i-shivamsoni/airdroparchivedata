@@ -14,20 +14,21 @@ website: "https://unlock-protocol.com"
 ticker: "UP"
 description: "A decentralized protocol for memberships, subscriptions, and ticketing onchain, enabling creators and developers to monetize access to their communities."
 mis-data-source: "coingecko"
-last_updated: "2026-11-28T15:04:54.000Z"
+last_updated: "2026-11-28T23:22:56.000Z"
+# miscellaneous data source section
 coingecko_id: "unlockprotocoltoken"
-current_price: 0.00071694
-market_cap: 398250
-market_cap_rank: 3703
-fully_diluted_valuation: 716940
+current_price: 0.00071864
+market_cap: 399174
+market_cap_rank: 3698
+fully_diluted_valuation: 718604
 circulating_supply: 555485061.18259
 total_supply: 1000000000.0
 max_supply: 1000000000.0
 ath: 0.084551
-ath_change_percentage: -99.15206
+ath_change_percentage: -99.15006
 ath_date: "2024-11-23T22:48:47.000Z"
 atl: 0.00065053
-atl_change_percentage: 10.20822
+atl_change_percentage: 10.4689
 atl_date: "2026-10-25T11:42:50.000Z"
 ---
 
