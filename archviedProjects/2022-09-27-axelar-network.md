@@ -14,21 +14,20 @@ website: "https://airdrop.axelar.network/"
 ticker: "AXL"
 description: "Axelar delivers secure interchain communication for Web3, allowing dApp users to interact with any asset or application on any chain with one click. It functions like Stripe for Web3."
 mis-data-source: "coingecko"
-last_updated: "2026-11-28T23:22:56.000Z"
-# miscellaneous data source section
+last_updated: "2026-11-29T05:45:48.000Z"
 coingecko_id: "axelar"
-current_price: 0.03073814
-market_cap: 38680916
-market_cap_rank: 467
-fully_diluted_valuation: 38784520
-circulating_supply: 1258279108.418417
-total_supply: 1261649292.060874
+current_price: 0.03041265
+market_cap: 38271644
+market_cap_rank: 466
+fully_diluted_valuation: 38370631
+circulating_supply: 1258411827.580947
+total_supply: 1261666602.986881
 max_supply: null
 ath: 2.64
-ath_change_percentage: -98.8374
+ath_change_percentage: -98.84971
 ath_date: "2024-03-01T01:20:05.000Z"
 atl: 0.02896515
-atl_change_percentage: 6.12111
+atl_change_percentage: 4.99739
 atl_date: "2026-11-21T06:17:20.000Z"
 ---
 

@@ -14,20 +14,21 @@ website: "https://ribbon.finance"
 ticker: "RBN"
 description: "A protocol that creates structured products for DeFi, combining options, futures, and fixed income to improve a portfolio's risk-return profile."
 mis-data-source: "coingecko"
-last_updated: "2026-11-28T23:22:56.000Z"
+last_updated: "2026-11-29T05:45:48.000Z"
+# miscellaneous data source section
 coingecko_id: "ribbon-finance"
-current_price: 0.01615414
-market_cap: 1087112
-market_cap_rank: 2689
-fully_diluted_valuation: 16153659
+current_price: 0.01580084
+market_cap: 1063368
+market_cap_rank: 2701
+fully_diluted_valuation: 15800844
 circulating_supply: 67298193.0
 total_supply: 1000000000.0
 max_supply: 1000000000.0
 ath: 5.54
-ath_change_percentage: -99.7085
+ath_change_percentage: -99.71488
 ath_date: "2021-10-07T14:30:49.000Z"
 atl: 0.01254771
-atl_change_percentage: 28.74168
+atl_change_percentage: 25.92607
 atl_date: "2026-05-11T09:46:00.000Z"
 ---
 

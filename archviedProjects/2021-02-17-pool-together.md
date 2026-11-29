@@ -14,21 +14,20 @@ website: "https://pooltogether.com"
 ticker: "POOL"
 description: "A decentralized and permissionless no-loss prize savings protocol where users can deposit funds and have a chance to win prizes."
 mis-data-source: "coingecko"
-last_updated: "2026-11-28T23:22:56.000Z"
-# miscellaneous data source section
+last_updated: "2026-11-29T05:45:48.000Z"
 coingecko_id: "pooltogether"
-current_price: 0.01060376
-market_cap: 101945
-market_cap_rank: 5568
-fully_diluted_valuation: 106034
+current_price: 0.01079071
+market_cap: 103746
+market_cap_rank: 5527
+fully_diluted_valuation: 107907
 circulating_supply: 9614359.528541
 total_supply: 10000000.0
 max_supply: 10000000.0
 ath: 53.98
-ath_change_percentage: -99.98036
+ath_change_percentage: -99.98001
 ath_date: "2021-02-19T20:38:40.000Z"
 atl: 0.00807171
-atl_change_percentage: 31.36945
+atl_change_percentage: 33.68557
 atl_date: "2026-11-22T11:17:20.000Z"
 ---
 
