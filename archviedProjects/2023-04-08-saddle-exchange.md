@@ -14,11 +14,10 @@ ticker: "SDL"
 description: "A decentralized automated market maker (AMM) on the Ethereum blockchain, optimized for trading pegged value crypto assets with minimal slippage. Saddle enables fast, low-cost, and low-slippage swaps for traders and high-yield pools for LPs."
 mis-data-source: "coingecko"
 last_updated: "2026-11-29T10:23:05.000Z"
-# miscellaneous data source section
 coingecko_id: "stake-link"
 current_price: 0.203397
 market_cap: 7691841
-market_cap_rank: 1259
+market_cap_rank: 1266
 fully_diluted_valuation: 20339711
 circulating_supply: 37816864.68621433
 total_supply: 100000000.0

@@ -14,13 +14,12 @@ website: "https://islamiccoin.net"
 ticker: "ISLM"
 description: "Islamic Coin is a native currency of HAQQ, a community-run network dedicated to empowering an ethics-first, Shariah-compliant financial ecosystem."
 mis-data-source: "coingecko"
-last_updated: "2026-11-29T15:05:52.000Z"
-# miscellaneous data source section
+last_updated: "2026-11-29T23:42:56.000Z"
 coingecko_id: "islamic-coin"
-current_price: 0.00026983
-market_cap: 1010004
-market_cap_rank: 2764
-fully_diluted_valuation: 4900992
+current_price: 0.00026982
+market_cap: 1009912
+market_cap_rank: 2754
+fully_diluted_valuation: 4900546
 circulating_supply: 3743055859.07864
 total_supply: 18162982098.425728
 max_supply: 100000000000.0
@@ -28,7 +27,7 @@ ath: 0.303274
 ath_change_percentage: -99.91103
 ath_date: "2023-10-14T16:00:00.000Z"
 atl: 0.0001598
-atl_change_percentage: 68.85661
+atl_change_percentage: 68.84765
 atl_date: "2026-10-17T06:25:40.000Z"
 ---
 

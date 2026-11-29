@@ -13,20 +13,21 @@ website: "https://sosovalue.com"
 ticker: "SOSO"
 description: "A cryptocurrency data aggregator providing real-time data, market trends, and investment research."
 mis-data-source: "coingecko"
-last_updated: "2026-11-29T15:05:52.000Z"
+last_updated: "2026-11-29T23:41:54.000Z"
+# miscellaneous data source section
 coingecko_id: "sosovalue"
-current_price: 0.348183
-market_cap: 127898092
-market_cap_rank: 202
-fully_diluted_valuation: 348336503
+current_price: 0.341819
+market_cap: 125492376
+market_cap_rank: 203
+fully_diluted_valuation: 341784424
 circulating_supply: 367168214.0
 total_supply: 1000000000.0
 max_supply: 1000000000.0
 ath: 1.42
-ath_change_percentage: -75.48921
+ath_change_percentage: -75.93721
 ath_date: "2025-01-25T04:11:14.000Z"
 atl: 0.249965
-atl_change_percentage: 39.29296
+atl_change_percentage: 36.747
 atl_date: "2026-11-23T09:56:00.000Z"
 ---
 

@@ -13,12 +13,11 @@ website: "https://mystiko.network"
 ticker: "XYZ"
 description: "Mystiko is a privacy-focused blockchain infrastructure that enables private transactions and scalable decentralized applications."
 mis-data-source: "coingecko"
-last_updated: "2026-11-29T15:05:52.000Z"
-# miscellaneous data source section
+last_updated: "2026-11-29T16:56:23.000Z"
 coingecko_id: "xzk"
-current_price: 6.041e-05
+current_price: 6.04e-05
 market_cap: 47269
-market_cap_rank: 6884
+market_cap_rank: 6874
 fully_diluted_valuation: 60405
 circulating_supply: 782531567.1879638
 total_supply: 1000000000.0
@@ -27,7 +26,7 @@ ath: 0.187647
 ath_change_percentage: -99.96781
 ath_date: "2024-06-18T02:31:06.000Z"
 atl: 3.504e-05
-atl_change_percentage: 72.38763
+atl_change_percentage: 72.38518
 atl_date: "2026-10-31T06:32:20.000Z"
 ---
 

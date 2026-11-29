@@ -13,20 +13,21 @@ website: "https://ens.domains"
 ticker: "ENS"
 description: "ENS is a decentralized domain name system on Ethereum that maps human-readable names to Ethereum addresses and other resources."
 mis-data-source: "coingecko"
-last_updated: "2026-11-29T15:05:52.000Z"
+last_updated: "2026-11-29T23:42:56.000Z"
+# miscellaneous data source section
 coingecko_id: "ethereum-name-service"
-current_price: 3.35
-market_cap: 141418008
+current_price: 3.31
+market_cap: 139749804
 market_cap_rank: 187
-fully_diluted_valuation: 334766198
+fully_diluted_valuation: 330817209
 circulating_supply: 42243813.45143092
 total_supply: 100000000.0
 max_supply: 100000000.0
 ath: 83.4
-ath_change_percentage: -95.98289
+ath_change_percentage: -96.02892
 ath_date: "2021-11-10T18:20:01.000Z"
 atl: 3.24
-atl_change_percentage: 3.51875
+atl_change_percentage: 2.33264
 atl_date: "2026-11-29T10:23:50.000Z"
 ---
 
