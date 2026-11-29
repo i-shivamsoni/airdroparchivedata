@@ -15,21 +15,20 @@ website: "https://www.puffer.fi/"
 ticker: "PUFFER"
 description: "Puffer Finance is a decentralized Ethereum infrastructure protocol focused on liquid restaking (LRT) and preconfirmation services, including Puffer UniFi and UniFi AVS."
 mis-data-source: "coingecko"
-last_updated: "2026-11-29T05:45:48.000Z"
-# miscellaneous data source section
+last_updated: "2026-11-29T15:05:52.000Z"
 coingecko_id: "puffer-finance"
-current_price: 0.01808763
-market_cap: 10810468
-market_cap_rank: 1050
-fully_diluted_valuation: 18087635
+current_price: 0.01776895
+market_cap: 10619085
+market_cap_rank: 1059
+fully_diluted_valuation: 17767421
 circulating_supply: 597671738.0
 total_supply: 1000000000.0
 max_supply: 1000000000.0
 ath: 0.990824
-ath_change_percentage: -98.17448
+ath_change_percentage: -98.20665
 ath_date: "2024-12-07T01:42:30.000Z"
 atl: 0.01151167
-atl_change_percentage: 57.12432
+atl_change_percentage: 54.35598
 atl_date: "2026-08-19T01:36:40.000Z"
 ---
 
