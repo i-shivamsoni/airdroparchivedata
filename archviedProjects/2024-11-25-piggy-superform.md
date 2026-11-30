@@ -14,10 +14,11 @@ ticker: "PIGGY"
 description: "A DeFi yield marketplace optimizing on-chain wealth by providing users access to diverse yield opportunities across multiple blockchains."
 mis-data-source: "coingecko"
 last_updated: "2026-11-29T17:56:51.000Z"
+# miscellaneous data source section
 coingecko_id: "piggy-2"
 current_price: 1.07e-06
 market_cap: 67446
-market_cap_rank: 6224
+market_cap_rank: 6235
 fully_diluted_valuation: 67446
 circulating_supply: 63123637092.72057
 total_supply: 63123637092.72057

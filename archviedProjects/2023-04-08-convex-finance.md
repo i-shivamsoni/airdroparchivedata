@@ -13,21 +13,20 @@ website: "https://www.convexfinance.com"
 ticker: "CVX"
 description: "A DeFi platform that enhances staking rewards for Curve Finance users, allowing liquidity providers and CRV stakers to earn additional CVX tokens."
 mis-data-source: "coingecko"
-last_updated: "2026-11-29T23:42:56.000Z"
-# miscellaneous data source section
+last_updated: "2026-11-30T06:22:54.000Z"
 coingecko_id: "convex-finance"
-current_price: 1.094
-market_cap: 101940560
+current_price: 1.098
+market_cap: 102339422
 market_cap_rank: 237
-fully_diluted_valuation: 109384717
+fully_diluted_valuation: 109812705
 circulating_supply: 93194518.49512771
 total_supply: 100000000.0
 max_supply: 100000000.0
 ath: 60.09
-ath_change_percentage: -98.17903
+ath_change_percentage: -98.1729
 ath_date: "2022-01-01T10:04:03.000Z"
 atl: 1.033
-atl_change_percentage: 5.89285
+atl_change_percentage: 6.24917
 atl_date: "2026-11-25T14:45:30.000Z"
 ---
 
