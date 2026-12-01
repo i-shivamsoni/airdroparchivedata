@@ -13,21 +13,20 @@ website: "https://www.sns.id/"
 ticker: "SNS"
 description: "Solana Name Service (SNS) is a decentralized naming system for Solana addresses, providing human-readable .sol domain names and identity management on the Solana blockchain."
 mis-data-source: "coingecko"
-last_updated: "2026-11-30T06:22:54.000Z"
-# miscellaneous data source section
+last_updated: "2026-12-01T01:07:47.000Z"
 coingecko_id: "solana-name-service"
-current_price: 0.00060743
-market_cap: 1516351
-market_cap_rank: 2397
-fully_diluted_valuation: 6065276
+current_price: 0.00059342
+market_cap: 1483539
+market_cap_rank: 2403
+fully_diluted_valuation: 5934029
 circulating_supply: 2500000000.0
 total_supply: 9999786890.2807
 max_supply: 10000000000.0
 ath: 0.00347868
-ath_change_percentage: -82.53847
+ath_change_percentage: -82.94133
 ath_date: "2025-09-18T17:28:25.000Z"
 atl: 0.00032399
-atl_change_percentage: 87.48568
+atl_change_percentage: 83.16011
 atl_date: "2026-10-14T16:00:10.000Z"
 ---
 

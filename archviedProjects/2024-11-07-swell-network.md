@@ -13,20 +13,21 @@ website: "https://www.swellnetwork.io"
 ticker: "SWELL"
 description: "Swell is a leading L2 restaking protocol offering native liquid staking and restaking for Ethereum and Bitcoin. It enables governance and infrastructure security via restaking protocols like EigenLayer and Symbiotic."
 mis-data-source: "coingecko"
-last_updated: "2026-11-30T06:22:54.000Z"
+last_updated: "2026-12-01T01:07:47.000Z"
+# miscellaneous data source section
 coingecko_id: "swell-network"
-current_price: 0.0004715
-market_cap: 2462333
-market_cap_rank: 2005
-fully_diluted_valuation: 4150796
+current_price: 0.00046138
+market_cap: 2409549
+market_cap_rank: 2014
+fully_diluted_valuation: 4061818
 circulating_supply: 5222439410.885976
 total_supply: 8803553898.69437
 max_supply: 10000000000.0
 ath: 0.069551
-ath_change_percentage: -99.32209
+ath_change_percentage: -99.33663
 ath_date: "2024-11-09T04:46:13.000Z"
 atl: 0.00045741
-atl_change_percentage: 3.08047
+atl_change_percentage: 0.86968
 atl_date: "2026-11-30T03:16:00.000Z"
 ---
 

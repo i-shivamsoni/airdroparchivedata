@@ -14,20 +14,21 @@ website: "https://mirror.finance/"
 ticker: "MIR"
 description: "A decentralized synthetic assets protocol built on the Terra blockchain, allowing users to trade tokenized versions of real-world assets."
 mis-data-source: "coingecko"
-last_updated: "2026-11-30T06:22:54.000Z"
+last_updated: "2026-12-01T01:07:47.000Z"
+# miscellaneous data source section
 coingecko_id: "mirror-protocol"
-current_price: 0.00058953
-market_cap: 45810
-market_cap_rank: 6943
-fully_diluted_valuation: 218363
+current_price: 0.00054815
+market_cap: 42614
+market_cap_rank: 7060
+fully_diluted_valuation: 203129
 circulating_supply: 77742679.93
 total_supply: 370575000.0
 max_supply: 370575000.0
 ath: 12.9
-ath_change_percentage: -99.99543
+ath_change_percentage: -99.99575
 ath_date: "2021-04-09T20:24:49.000Z"
 atl: 0.00038016
-atl_change_percentage: 55.07213
+atl_change_percentage: 44.18713
 atl_date: "2026-09-11T11:54:30.000Z"
 ---
 
