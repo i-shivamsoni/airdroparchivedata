@@ -14,21 +14,22 @@ website: "https://unlock-protocol.com"
 ticker: "UDT"
 description: "A decentralized protocol for memberships and access control, enabling users to create and manage locks on Ethereum and other supported networks."
 mis-data-source: "coingecko"
-last_updated: "2026-12-01T01:07:47.000Z"
+last_updated: "2026-12-01T03:39:35.000Z"
+# miscellaneous data source section
 coingecko_id: "unlockprotocoltoken"
-current_price: 6.707e-05
-market_cap: 37256
-market_cap_rank: 7344
-fully_diluted_valuation: 67069
+current_price: 1.061e-05
+market_cap: 5892.83
+market_cap_rank: 11612
+fully_diluted_valuation: 10608.44
 circulating_supply: 555485061.18259
 total_supply: 1000000000.0
 max_supply: 1000000000.0
 ath: 0.084551
-ath_change_percentage: -99.92068
+ath_change_percentage: -99.98745
 ath_date: "2024-11-23T22:48:47.000Z"
-atl: 5.841e-05
-atl_change_percentage: 14.82074
-atl_date: "2026-11-29T04:01:10.000Z"
+atl: 1.051e-05
+atl_change_percentage: 0.93458
+atl_date: "2026-12-01T03:00:00.000Z"
 ---
 
 ## Airdrop Details

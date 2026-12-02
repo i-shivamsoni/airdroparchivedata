@@ -13,21 +13,20 @@ website: "https://jupuary.jup.ag"
 ticker: "JUP"
 description: "A decentralized autonomous organization focused on enhancing the Jupiter ecosystem through community engagement and innovative trading solutions."
 mis-data-source: "coingecko"
-last_updated: "2026-12-01T01:07:47.000Z"
-# miscellaneous data source section
+last_updated: "2026-12-02T01:17:57.000Z"
 coingecko_id: "jupiter"
-current_price: 0.00016793
-market_cap: 167928
-market_cap_rank: 4788
-fully_diluted_valuation: 167928
+current_price: 0.00016748
+market_cap: 167472
+market_cap_rank: 4800
+fully_diluted_valuation: 167472
 circulating_supply: 1000000000.0
 total_supply: 1000000000.0
 max_supply: null
 ath: 0.128999
-ath_change_percentage: -99.86982
+ath_change_percentage: -99.87017
 ath_date: "2021-03-22T00:37:18.000Z"
 atl: 4.35e-06
-atl_change_percentage: 3757.51451
+atl_change_percentage: 3747.25552
 atl_date: "2020-10-16T02:27:38.000Z"
 ---
 
