@@ -15,21 +15,20 @@ website: "https://dfinity.org"
 ticker: "ICP"
 description: "A decentralized cloud computing platform designed to run applications on a public blockchain with high scalability and security."
 mis-data-source: "coingecko"
-last_updated: "2026-12-02T01:17:57.000Z"
-# miscellaneous data source section
+last_updated: "2026-12-03T06:17:48.000Z"
 coingecko_id: "internet-computer"
-current_price: 1.94
-market_cap: 1084830463
-market_cap_rank: 65
-fully_diluted_valuation: 1084830463
-circulating_supply: 559195745.6436843
-total_supply: 559195745.6436843
+current_price: 1.91
+market_cap: 1066984761
+market_cap_rank: 64
+fully_diluted_valuation: 1066984761
+circulating_supply: 559200150.6978853
+total_supply: 559200150.6978853
 max_supply: null
 ath: 700.65
-ath_change_percentage: -99.72297
+ath_change_percentage: -99.72767
 ath_date: "2021-05-10T08:05:53.000Z"
 atl: 1.86
-atl_change_percentage: 4.16026
+atl_change_percentage: 2.39395
 atl_date: "2026-11-29T10:23:50.000Z"
 ---
 

@@ -13,20 +13,21 @@ website: "https://www.ampleforth.org/"
 ticker: "AMPL (Ampleforth) / FORTH (Governance Token)"
 description: "Ampleforth is a rebasing cryptocurrency designed to be a financial building block for DeFi and traditional finance. It functions independently of traditional banks and lenders of last resort."
 mis-data-source: "coingecko"
-last_updated: "2026-12-02T01:17:57.000Z"
+last_updated: "2026-12-03T06:17:48.000Z"
+# miscellaneous data source section
 coingecko_id: "ampleforth-governance-token"
-current_price: 0.10215
-market_cap: 1113795
-market_cap_rank: 2676
-fully_diluted_valuation: 1562677
+current_price: 0.108111
+market_cap: 1178792
+market_cap_rank: 2596
+fully_diluted_valuation: 1653868
 circulating_supply: 10903546.615770038
 total_supply: 15297897.14455933
 max_supply: null
 ath: 180.47
-ath_change_percentage: -99.9434
+ath_change_percentage: -99.9401
 ath_date: "2021-04-21T08:13:43.000Z"
 atl: 0.078123
-atl_change_percentage: 30.75493
+atl_change_percentage: 38.38525
 atl_date: "2026-11-02T16:28:00.000Z"
 ---
 

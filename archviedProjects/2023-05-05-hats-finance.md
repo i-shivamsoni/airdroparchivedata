@@ -13,20 +13,21 @@ website: "https://hats.finance"
 ticker: "HATS"
 description: "A decentralized protocol focused on security and bug bounty vaults to incentivize ethical hacking and secure Web3 infrastructure."
 mis-data-source: "coingecko"
-last_updated: "2026-12-02T01:17:57.000Z"
+last_updated: "2026-12-03T06:17:48.000Z"
+# miscellaneous data source section
 coingecko_id: "hat"
-current_price: 0.00067499
-market_cap: 9734.52
-market_cap_rank: 10372
-fully_diluted_valuation: 41819
+current_price: 0.00064293
+market_cap: 9272.19
+market_cap_rank: 10475
+fully_diluted_valuation: 39833
 circulating_supply: 14421814.19403378
 total_supply: 61955726.73853378
 max_supply: 100000000.0
 ath: 0.0469251
-ath_change_percentage: -98.56157
+ath_change_percentage: -98.62988
 ath_date: "2024-07-26T07:54:13.000Z"
 atl: 0.00062643
-atl_change_percentage: 7.75073
+atl_change_percentage: 2.63325
 atl_date: "2026-11-21T06:18:50.000Z"
 ---
 

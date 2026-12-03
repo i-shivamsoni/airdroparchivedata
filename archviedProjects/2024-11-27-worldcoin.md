@@ -14,20 +14,21 @@ website: "https://worldcoin.org"
 ticker: "WLD"
 description: "A decentralized protocol aiming to provide a universal digital identity (World ID) and a global currency (WLD) to promote financial inclusion and verify human uniqueness."
 mis-data-source: "coingecko"
-last_updated: "2026-12-02T01:17:57.000Z"
+last_updated: "2026-12-03T06:17:48.000Z"
+# miscellaneous data source section
 coingecko_id: "worldcoin-wld"
-current_price: 0.242499
-market_cap: 925033486
+current_price: 0.230438
+market_cap: 879476963
 market_cap_rank: 70
-fully_diluted_valuation: 2424628651
-circulating_supply: 3815155304.269148
+fully_diluted_valuation: 2304376912
+circulating_supply: 3816549969.049926
 total_supply: 10000000000.0
 max_supply: 10000000000.0
 ath: 11.74
-ath_change_percentage: -97.93453
+ath_change_percentage: -98.03726
 ath_date: "2024-03-09T16:10:42.000Z"
 atl: 0.210654
-atl_change_percentage: 15.11715
+atl_change_percentage: 9.39162
 atl_date: "2026-11-21T06:18:00.000Z"
 ---
 
