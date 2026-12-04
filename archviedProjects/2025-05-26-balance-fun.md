@@ -14,21 +14,20 @@ website: "https://balance.fun"
 ticker: "EPT"
 description: "Balance is a Web3 platform that combines social features with AI agents, offering a comprehensive ecosystem for community engagement and rewards."
 mis-data-source: "coingecko"
-last_updated: "2026-12-03T06:17:48.000Z"
-# miscellaneous data source section
+last_updated: "2026-12-04T07:31:53.000Z"
 coingecko_id: "balance"
-current_price: 0.00019701
-market_cap: 456388
-market_cap_rank: 3529
-fully_diluted_valuation: 1970092
+current_price: 0.0001767
+market_cap: 409331
+market_cap_rank: 3625
+fully_diluted_valuation: 1766962
 circulating_supply: 2316583333.0
 total_supply: 10000000000.0
 max_supply: 10000000002.0
 ath: 0.01708052
-ath_change_percentage: -98.84659
+ath_change_percentage: -98.96551
 ath_date: "2025-04-21T05:21:11.000Z"
 atl: 0.00012143
-atl_change_percentage: 62.24726
+atl_change_percentage: 45.51843
 atl_date: "2026-11-30T01:11:40.000Z"
 ---
 

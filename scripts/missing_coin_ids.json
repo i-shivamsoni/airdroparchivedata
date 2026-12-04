@@ -160,6 +160,10 @@
     "reason": "not_found_in_coingecko"
   },
   {
+    "id": "pirate-token",
+    "reason": "not_found_in_coingecko"
+  },
+  {
     "id": "thruster",
     "reason": "not_found_in_coingecko"
   },

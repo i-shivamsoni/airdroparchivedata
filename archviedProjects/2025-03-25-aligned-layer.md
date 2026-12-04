@@ -15,21 +15,20 @@ website: "https://alignedfoundation.org"
 ticker: "ALIGN"
 description: "A foundation dedicated to supporting and advancing projects within the Ethereum and Zero Knowledge (ZK) ecosystems."
 mis-data-source: "coingecko"
-last_updated: "2026-12-03T06:17:48.000Z"
-# miscellaneous data source section
+last_updated: "2026-12-04T07:31:53.000Z"
 coingecko_id: "aligned"
-current_price: 0.00287878
-market_cap: 4698166
-market_cap_rank: 1538
-fully_diluted_valuation: 28787782
+current_price: 0.00286749
+market_cap: 4679740
+market_cap_rank: 1530
+fully_diluted_valuation: 28674877
 circulating_supply: 1632000000.0
 total_supply: 10000000000.0
 max_supply: 10000000000.0
 ath: 0.03380897
-ath_change_percentage: -91.48516
+ath_change_percentage: -91.51856
 ath_date: "2026-08-20T15:07:00.000Z"
 atl: 0.00270702
-atl_change_percentage: 6.34477
+atl_change_percentage: 5.92769
 atl_date: "2026-11-21T10:30:50.000Z"
 ---
 
