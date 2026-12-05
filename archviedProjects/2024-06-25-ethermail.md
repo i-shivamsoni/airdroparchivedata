@@ -13,21 +13,22 @@ website: "https://ethermail.io"
 ticker: "EMT"
 description: "A blockchain-based email platform designed to provide secure, anonymous, and user-controlled email communication. It bridges the gap between Web2 and Web3, rewarding users for engagement with consensual marketing."
 mis-data-source: "coingecko"
-last_updated: "2026-12-05T06:10:57.000Z"
+last_updated: "2026-12-05T19:53:56.000Z"
+# miscellaneous data source section
 coingecko_id: "email-token"
-current_price: 0.00027887
+current_price: 0.00024406
 market_cap: 0.0
 market_cap_rank: null
-fully_diluted_valuation: 278865
+fully_diluted_valuation: 244054
 circulating_supply: 0.0
 total_supply: 1000000000.0
 max_supply: 1000000000.0
 ath: 0.435916
-ath_change_percentage: -99.93603
+ath_change_percentage: -99.94401
 ath_date: "2024-06-12T18:03:48.000Z"
-atl: 0.00027886
-atl_change_percentage: 0.00523
-atl_date: "2026-12-05T06:09:10.000Z"
+atl: 0.00023294
+atl_change_percentage: 4.77098
+atl_date: "2026-12-05T10:15:10.000Z"
 ---
 
 ## Airdrop Details
