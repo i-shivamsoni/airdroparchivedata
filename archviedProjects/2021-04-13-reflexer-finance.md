@@ -14,21 +14,22 @@ website: "Not Known"
 ticker: "FLX"
 description: "A governance-minimized protocol designed to allow the market to govern itself with minimal intervention."
 mis-data-source: "coingecko"
-last_updated: "2026-12-04T20:19:52.000Z"
+last_updated: "2026-12-05T06:10:57.000Z"
+# miscellaneous data source section
 coingecko_id: "reflexer-ungovernance-token"
-current_price: 0.475081
-market_cap: 393258
-market_cap_rank: 3637
-fully_diluted_valuation: 455069
+current_price: 0.427006
+market_cap: 353177
+market_cap_rank: 3705
+fully_diluted_valuation: 408688
 circulating_supply: 827118.0855017812
 total_supply: 957122.2961293116
 max_supply: null
 ath: 1839.79
-ath_change_percentage: -99.97418
+ath_change_percentage: -99.97679
 ath_date: "2021-04-15T12:14:47.000Z"
-atl: 0.464762
-atl_change_percentage: 2.22031
-atl_date: "2026-12-03T12:58:00.000Z"
+atl: 0.405258
+atl_change_percentage: 5.36643
+atl_date: "2026-12-04T23:16:20.000Z"
 ---
 
 ## Airdrop Details

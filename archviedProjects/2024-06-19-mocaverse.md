@@ -14,21 +14,22 @@ website: "https://mocaverse.io"
 ticker: "MOCA"
 description: "Mocaverse is the upcoming membership NFT collection for the Animoca Brands ecosystem."
 mis-data-source: "coingecko"
-last_updated: "2026-12-04T20:19:52.000Z"
+last_updated: "2026-12-05T06:10:57.000Z"
+# miscellaneous data source section
 coingecko_id: "mocaverse"
-current_price: 0.00482852
-market_cap: 23402315
-market_cap_rank: 644
-fully_diluted_valuation: 42876574
+current_price: 0.00455831
+market_cap: 22117136
+market_cap_rank: 639
+fully_diluted_valuation: 40521931
 circulating_supply: 4851613799.4725
 total_supply: 8888888888.0
 max_supply: 8888888888.0
 ath: 0.477373
-ath_change_percentage: -98.98852
+ath_change_percentage: -99.04513
 ath_date: "2024-12-24T19:17:29.000Z"
-atl: 0.00476415
-atl_change_percentage: 1.35115
-atl_date: "2026-12-04T20:06:40.000Z"
+atl: 0.0043014
+atl_change_percentage: 5.97271
+atl_date: "2026-12-04T23:15:20.000Z"
 ---
 
 ## Airdrop Details
