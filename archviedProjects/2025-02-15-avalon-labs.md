@@ -13,20 +13,21 @@ website: "https://www.avalonfinance.xyz/"
 ticker: "AVL"
 description: "Avalon Labs is a blockchain-based platform focused on decentralized finance (DeFi) solutions."
 mis-data-source: "coingecko"
-last_updated: "2026-12-05T19:53:56.000Z"
+last_updated: "2026-12-06T05:56:49.000Z"
+# miscellaneous data source section
 coingecko_id: "avalon-2"
-current_price: 0.00877598
-market_cap: 4117462
-market_cap_rank: 1538
-fully_diluted_valuation: 8775917
+current_price: 0.00920362
+market_cap: 4318130
+market_cap_rank: 1520
+fully_diluted_valuation: 9203620
 circulating_supply: 469177341.0
 total_supply: 1000000000.0
 max_supply: 1000000000.0
 ath: 0.787073
-ath_change_percentage: -98.88498
+ath_change_percentage: -98.83065
 ath_date: "2025-03-07T18:15:44.000Z"
 atl: 0.00845691
-atl_change_percentage: 3.77294
+atl_change_percentage: 8.82961
 atl_date: "2026-12-05T13:45:40.000Z"
 ---
 

@@ -14,21 +14,20 @@ website: "https://www.eigenfoundation.org"
 ticker: "EIGEN"
 description: "The Eigen Foundation is dedicated to accelerating the growth of the EigenLayer ecosystem, which enables staked ETH to be used as cryptoeconomic security for protocols beyond Ethereum, fostering open innovation."
 mis-data-source: "coingecko"
-last_updated: "2026-12-05T19:53:56.000Z"
-# miscellaneous data source section
+last_updated: "2026-12-06T05:56:49.000Z"
 coingecko_id: "eigenlayer"
-current_price: 0.063476
-market_cap: 67567401
-market_cap_rank: 288
-fully_diluted_valuation: 118702463
+current_price: 0.068215
+market_cap: 72639694
+market_cap_rank: 276
+fully_diluted_valuation: 127613471
 circulating_supply: 1064857529.7478337
 total_supply: 1870742540.3755867
 max_supply: null
 ath: 5.65
-ath_change_percentage: -98.87569
+ath_change_percentage: -98.79174
 ath_date: "2024-12-16T19:45:30.000Z"
 atl: 0.062185
-atl_change_percentage: 2.07529
+atl_change_percentage: 9.69733
 atl_date: "2026-12-05T16:36:20.000Z"
 ---
 
