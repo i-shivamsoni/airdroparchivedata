@@ -13,20 +13,21 @@ website: "https://www.odos.xyz/"
 ticker: "ODOS"
 description: "A DeFi protocol optimizing token swaps and trades with advanced routing and aggregation mechanisms."
 mis-data-source: "coingecko"
-last_updated: "2026-12-06T14:39:43.000Z"
+last_updated: "2026-12-06T23:55:54.000Z"
+# miscellaneous data source section
 coingecko_id: "odos"
-current_price: 1.701e-05
-market_cap: 27221
-market_cap_rank: 7779
-fully_diluted_valuation: 170133
+current_price: 4.703e-05
+market_cap: 75247
+market_cap_rank: 5867
+fully_diluted_valuation: 470297
 circulating_supply: 1600000001.3788853
 total_supply: 10000000000.0
 max_supply: 10000000000.0
 ath: 0.04904018
-ath_change_percentage: -99.96531
+ath_change_percentage: -99.9041
 ath_date: "2024-12-21T04:30:25.000Z"
 atl: 8e-06
-atl_change_percentage: 112.62727
+atl_change_percentage: 487.78307
 atl_date: "2026-12-04T15:55:30.000Z"
 ---
 

@@ -15,21 +15,20 @@ website: "https://www.layerzero.foundation/"
 ticker: "ZRO"
 description: "LayerZero is an omnichain interoperability protocol that enables censorship-resistant messaging and permissionless development through immutable smart contracts."
 mis-data-source: "coingecko"
-last_updated: "2026-12-06T15:25:48.000Z"
-# miscellaneous data source section
+last_updated: "2026-12-06T23:55:54.000Z"
 coingecko_id: "layerzero"
-current_price: 0.710726
-market_cap: 284273585
+current_price: 0.693775
+market_cap: 277442989
 market_cap_rank: 119
-fully_diluted_valuation: 710726380
+fully_diluted_valuation: 693648871
 circulating_supply: 399976127.7281288
 total_supply: 1000000000.0
 max_supply: 1000000000.0
 ath: 7.47
-ath_change_percentage: -90.49138
+ath_change_percentage: -90.71817
 ath_date: "2024-12-06T06:15:52.000Z"
 atl: 0.63971
-atl_change_percentage: 11.10137
+atl_change_percentage: 8.45154
 atl_date: "2026-12-04T23:10:00.000Z"
 ---
 

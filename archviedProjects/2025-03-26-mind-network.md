@@ -15,20 +15,21 @@ website: "https://mindnetwork.xyz"
 ticker: "FHE"
 description: "Mind Network is building a quantum-resistant, fully homomorphic encryption (FHE) infrastructure for secure, privacy-preserving data and AI computation in Web3."
 mis-data-source: "coingecko"
-last_updated: "2026-12-06T15:25:48.000Z"
+last_updated: "2026-12-06T23:55:54.000Z"
+# miscellaneous data source section
 coingecko_id: "mind-network"
-current_price: 0.01905135
-market_cap: 4743786
-market_cap_rank: 1466
-fully_diluted_valuation: 19051350
+current_price: 0.01938125
+market_cap: 4826227
+market_cap_rank: 1460
+fully_diluted_valuation: 19382439
 circulating_supply: 249000000.0
 total_supply: 1000000000.0
 max_supply: 1000000000.0
 ath: 0.296941
-ath_change_percentage: -93.58414
+ath_change_percentage: -93.47304
 ath_date: "2026-01-20T21:35:24.000Z"
 atl: 0.01309726
-atl_change_percentage: 45.46062
+atl_change_percentage: 47.97947
 atl_date: "2026-11-14T22:12:40.000Z"
 ---
 
