@@ -13,21 +13,20 @@ website: "https://www.wayfinder.ai"
 ticker: "PROMPT"
 description: "Wayfinder is an AI-powered platform that combines social missions and wallet missions with a unique caching program, offering a comprehensive ecosystem for community engagement and rewards."
 mis-data-source: "coingecko"
-last_updated: "2026-12-06T23:55:54.000Z"
-# miscellaneous data source section
+last_updated: "2026-12-07T06:59:51.000Z"
 coingecko_id: "wayfinder"
-current_price: 0.00720841
-market_cap: 2797883
-market_cap_rank: 1816
-fully_diluted_valuation: 7197711
+current_price: 0.00718139
+market_cap: 2791538
+market_cap_rank: 1824
+fully_diluted_valuation: 7181387
 circulating_supply: 388718429.98927176
 total_supply: 1000000000.0
 max_supply: 1000000000.0
 ath: 0.607139
-ath_change_percentage: -98.81272
+ath_change_percentage: -98.81717
 ath_date: "2025-04-12T08:05:52.000Z"
 atl: 0.00631146
-atl_change_percentage: 14.2113
+atl_change_percentage: 13.78322
 atl_date: "2026-12-05T17:46:40.000Z"
 ---
 

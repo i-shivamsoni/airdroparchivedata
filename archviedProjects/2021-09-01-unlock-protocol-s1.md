@@ -15,11 +15,10 @@ ticker: "UDT"
 description: "A decentralized protocol for memberships and access control, enabling users to create and manage locks on Ethereum and other supported networks."
 mis-data-source: "coingecko"
 last_updated: "2026-12-01T03:39:35.000Z"
-# miscellaneous data source section
 coingecko_id: "unlockprotocoltoken"
 current_price: 1.061e-05
 market_cap: 5892.83
-market_cap_rank: 11336
+market_cap_rank: 11341
 fully_diluted_valuation: 10608.44
 circulating_supply: 555485061.18259
 total_supply: 1000000000.0

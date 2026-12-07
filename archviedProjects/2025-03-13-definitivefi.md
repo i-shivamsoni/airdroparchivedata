@@ -13,20 +13,21 @@ website: "https://definitive.fi"
 ticker: "EDGE"
 description: "A multichain trading platform providing advanced order types across major chains with a noncustodial, gasless, and MEV-resistant experience."
 mis-data-source: "coingecko"
-last_updated: "2026-12-06T23:55:54.000Z"
+last_updated: "2026-12-07T07:00:54.000Z"
+# miscellaneous data source section
 coingecko_id: "definitive"
-current_price: 0.064664
-market_cap: 17809927
-market_cap_rank: 750
-fully_diluted_valuation: 64662657
+current_price: 0.065074
+market_cap: 17917398
+market_cap_rank: 749
+fully_diluted_valuation: 65052852
 circulating_supply: 275428323.9708468
 total_supply: 1000000000.0
 max_supply: 1000000000.0
 ath: 0.863815
-ath_change_percentage: -92.51415
+ath_change_percentage: -92.46669
 ath_date: "2025-08-17T08:37:15.000Z"
 atl: 0.02743045
-atl_change_percentage: 135.73757
+atl_change_percentage: 137.23232
 atl_date: "2025-04-02T09:36:20.000Z"
 ---
 

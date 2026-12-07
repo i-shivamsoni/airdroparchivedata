@@ -13,21 +13,20 @@ website: "https://solv.finance"
 ticker: "SOLV"
 description: "Leading Bitcoin staking platform facilitating on-chain BTC reserves and DeFi integration."
 mis-data-source: "coingecko"
-last_updated: "2026-12-06T23:55:54.000Z"
-# miscellaneous data source section
+last_updated: "2026-12-07T07:00:54.000Z"
 coingecko_id: "solv-protocol"
-current_price: 0.00335336
-market_cap: 20437458
-market_cap_rank: 686
-fully_diluted_valuation: 32394703
+current_price: 0.0033926
+market_cap: 20671424
+market_cap_rank: 682
+fully_diluted_valuation: 32765553
 circulating_supply: 6094386667.0
 total_supply: 9660000000.0
 max_supply: 9660000000.0
 ath: 0.200083
-ath_change_percentage: -98.32402
+ath_change_percentage: -98.30441
 ath_date: "2025-01-17T02:15:27.000Z"
 atl: 0.0021504
-atl_change_percentage: 55.94132
+atl_change_percentage: 57.76592
 atl_date: "2026-08-14T12:23:00.000Z"
 ---
 
