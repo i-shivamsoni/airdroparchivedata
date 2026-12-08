@@ -14,21 +14,20 @@ website: "https://nyanheroes.com"
 ticker: "NYAN"
 description: "A team-based hero shooter featuring cats piloting giant mechs, utilizing unique abilities and strategic combat."
 mis-data-source: "coingecko"
-last_updated: "2026-12-08T01:18:57.000Z"
-# miscellaneous data source section
+last_updated: "2026-12-08T17:41:55.000Z"
 coingecko_id: "nyan"
-current_price: 0.00032839
-market_cap: 133215
-market_cap_rank: 4926
-fully_diluted_valuation: 328398
+current_price: 0.0003279
+market_cap: 133011
+market_cap_rank: 4923
+fully_diluted_valuation: 327896
 circulating_supply: 405650108.91679585
 total_supply: 1000000000.0
 max_supply: 1000000000.0
 ath: 0.457078
-ath_change_percentage: -99.92815
+ath_change_percentage: -99.92826
 ath_date: "2024-05-21T03:00:58.000Z"
 atl: 0.00032349
-atl_change_percentage: 1.51533
+atl_change_percentage: 1.36248
 atl_date: "2026-12-05T03:00:10.000Z"
 ---
 

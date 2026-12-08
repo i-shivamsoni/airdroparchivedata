@@ -13,20 +13,21 @@ website: "https://obol.org"
 ticker: "OBOL"
 description: "A community dedicated to scaling Ethereum by enhancing the security, resiliency, and decentralization of the consensus layer through the development and deployment of distributed validators."
 mis-data-source: "coingecko"
-last_updated: "2026-12-08T01:18:57.000Z"
+last_updated: "2026-12-08T17:41:55.000Z"
+# miscellaneous data source section
 coingecko_id: "obol-2"
-current_price: 0.00162793
-market_cap: 566079
-market_cap_rank: 3216
-fully_diluted_valuation: 813980
+current_price: 0.00164259
+market_cap: 571165
+market_cap_rank: 3201
+fully_diluted_valuation: 821294
 circulating_supply: 347722903.0
 total_supply: 500000000.0
 max_supply: 500000000.0
 ath: 0.380077
-ath_change_percentage: -99.57168
+ath_change_percentage: -99.56783
 ath_date: "2025-05-07T03:26:04.000Z"
 atl: 0.00144338
-atl_change_percentage: 12.78611
+atl_change_percentage: 13.80166
 atl_date: "2026-12-05T20:31:50.000Z"
 ---
 
