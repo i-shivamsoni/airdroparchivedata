@@ -13,21 +13,20 @@ website: "https://prismafinance.com/"
 ticker: "PRISMA"
 description: "Prisma Finance is a decentralized borrowing protocol that allows users to mint a stablecoin, mkUSD, fully collateralized by liquid staking tokens. It aims to enhance the utility of Ethereum liquid staking tokens across DeFi platforms."
 mis-data-source: "coingecko"
-last_updated: "2026-12-08T17:41:55.000Z"
-# miscellaneous data source section
+last_updated: "2026-12-09T03:14:56.000Z"
 coingecko_id: "prisma-governance-token"
-current_price: 0.00309671
-market_cap: 288356
-market_cap_rank: 3937
-fully_diluted_valuation: 929014
+current_price: 0.00309235
+market_cap: 287691
+market_cap_rank: 3932
+fully_diluted_valuation: 926874
 circulating_supply: 93116604.40534908
 total_supply: 300000000.0
 max_supply: 300000000.0
 ath: 18.64
-ath_change_percentage: -99.98339
+ath_change_percentage: -99.98341
 ath_date: "2023-11-01T18:59:38.000Z"
 atl: 0.00303178
-atl_change_percentage: 2.14181
+atl_change_percentage: 1.99773
 atl_date: "2026-12-06T02:21:10.000Z"
 ---
 

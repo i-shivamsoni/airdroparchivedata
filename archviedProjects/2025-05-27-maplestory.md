@@ -14,21 +14,20 @@ website: "https://msu.io"
 ticker: "NXPC"
 description: "NEXPACE is a Web3 IP-expansion initiative backed by Nexon, featuring the NXPC token as an integral part of the MapleStory Universe (MSU) ecosystem, bringing the iconic 23-year-old gaming IP to blockchain."
 mis-data-source: "coingecko"
-last_updated: "2026-12-08T17:41:55.000Z"
-# miscellaneous data source section
+last_updated: "2026-12-09T03:14:56.000Z"
 coingecko_id: "story-2"
-current_price: 0.0533
-market_cap: 19313249
-market_cap_rank: 704
-fully_diluted_valuation: 55212232
-circulating_supply: 362347004.0
-total_supply: 1035868505.0
+current_price: 0.052734
+market_cap: 19109211
+market_cap_rank: 710
+fully_diluted_valuation: 54627738
+circulating_supply: 362362681.0
+total_supply: 1035890669.0
 max_supply: null
 ath: 14.78
-ath_change_percentage: -99.63944
+ath_change_percentage: -99.64327
 ath_date: "2025-09-21T13:07:34.000Z"
 atl: 0.0458737
-atl_change_percentage: 16.1895
+atl_change_percentage: 14.9543
 atl_date: "2026-12-05T15:58:30.000Z"
 ---
 
