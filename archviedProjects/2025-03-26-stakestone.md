@@ -13,20 +13,21 @@ website: "https://stakestone.io"
 ticker: "STO"
 description: "StakeStone is an omnichain liquidity infrastructure protocol, enabling efficient, active liquidity provision and distribution across multiple blockchains."
 mis-data-source: "coingecko"
-last_updated: "2026-12-09T03:14:56.000Z"
+last_updated: "2026-12-09T19:58:55.000Z"
+# miscellaneous data source section
 coingecko_id: "stakestone"
-current_price: 0.01719683
-market_cap: 3876010
-market_cap_rank: 1595
-fully_diluted_valuation: 17201230
+current_price: 0.01712345
+market_cap: 3856759
+market_cap_rank: 1604
+fully_diluted_valuation: 17115794
 circulating_supply: 225333333.0
 total_supply: 1000000000.0
 max_supply: 1000000000.0
 ath: 1.77
-ath_change_percentage: -99.02851
+ath_change_percentage: -99.03265
 ath_date: "2026-04-02T09:19:00.000Z"
 atl: 0.01364664
-atl_change_percentage: 26.01507
+atl_change_percentage: 25.47737
 atl_date: "2026-12-04T23:10:00.000Z"
 ---
 

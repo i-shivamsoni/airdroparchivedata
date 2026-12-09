@@ -13,20 +13,21 @@ website: "https://creator.bid/"
 ticker: "BID"
 description: "A decentralized platform that enables users to earn and engage with creators through CreatorPoints and token-based memberships."
 mis-data-source: "coingecko"
-last_updated: "2026-12-09T03:14:56.000Z"
+last_updated: "2026-12-09T19:58:55.000Z"
+# miscellaneous data source section
 coingecko_id: "creatorbid"
-current_price: 0.00279447
-market_cap: 1075998
-market_cap_rank: 2599
-fully_diluted_valuation: 2791615
+current_price: 0.002906
+market_cap: 1120123
+market_cap_rank: 2567
+fully_diluted_valuation: 2906097
 circulating_supply: 385439130.0
 total_supply: 1000000000.0
 max_supply: 1000000000.0
 ath: 0.265326
-ath_change_percentage: -98.94678
+ath_change_percentage: -98.90474
 ath_date: "2025-01-23T05:40:03.000Z"
 atl: 0.0025306
-atl_change_percentage: 10.42731
+atl_change_percentage: 14.83456
 atl_date: "2026-12-05T16:38:40.000Z"
 ---
 

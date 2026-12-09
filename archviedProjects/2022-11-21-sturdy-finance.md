@@ -14,20 +14,21 @@ website: "https://sturdy.finance"
 ticker: "STRDY"
 description: "A lending protocol that enables borrowers to farm with up to 10x leverage on projects like Convex and Aura, while allowing lenders to earn yield without the associated risks and costs."
 mis-data-source: "coingecko"
-last_updated: "2026-12-08T16:19:33.000Z"
+last_updated: "2026-12-09T13:01:19.000Z"
+# miscellaneous data source section
 coingecko_id: "sturdy"
-current_price: 0.00483211
-market_cap: 45039
-market_cap_rank: 6721
-fully_diluted_valuation: 483211
+current_price: 0.00503256
+market_cap: 46907
+market_cap_rank: 6688
+fully_diluted_valuation: 503256
 circulating_supply: 9320719.856738687
 total_supply: 100000000.0
 max_supply: 100000000.0
 ath: 3.83
-ath_change_percentage: -99.8739
+ath_change_percentage: -99.86867
 ath_date: "2024-11-25T04:55:24.000Z"
 atl: 0.00468326
-atl_change_percentage: 3.17836
+atl_change_percentage: 7.45845
 atl_date: "2026-12-05T11:50:40.000Z"
 ---
 
