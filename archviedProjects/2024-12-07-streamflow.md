@@ -13,20 +13,21 @@ website: "https://streamflow.foundation"
 ticker: "STREAM"
 description: "A decentralized protocol focused on digital asset management, including token streaming, vesting, and incentive alignment."
 mis-data-source: "coingecko"
-last_updated: "2026-12-10T13:07:51.000Z"
+last_updated: "2026-12-11T08:53:49.000Z"
+# miscellaneous data source section
 coingecko_id: "streamflow"
-current_price: 0.00936536
-market_cap: 1574921
-market_cap_rank: 2285
-fully_diluted_valuation: 2809597
-circulating_supply: 168164418.015457
-total_supply: 299998727.836381
+current_price: 0.00900931
+market_cap: 1516963
+market_cap_rank: 2288
+fully_diluted_valuation: 2702782
+circulating_supply: 168377218.15176
+total_supply: 299998724.724486
 max_supply: 1000000000.0
 ath: 0.180045
-ath_change_percentage: -94.79832
+ath_change_percentage: -94.99608
 ath_date: "2024-12-17T20:15:20.000Z"
 atl: 0.00378126
-atl_change_percentage: 147.67866
+atl_change_percentage: 138.2624
 atl_date: "2026-05-01T21:39:00.000Z"
 ---
 

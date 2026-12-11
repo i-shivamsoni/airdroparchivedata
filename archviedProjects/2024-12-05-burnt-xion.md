@@ -15,20 +15,21 @@ website: "https://xion.burnt.com"
 ticker: "XION"
 description: "XION is the first walletless Layer 1 blockchain focused on making Web3 accessible to everyone. It facilitates network usage fees, governance, proof-of-stake security, liquidity, and serves as a medium of exchange."
 mis-data-source: "coingecko"
-last_updated: "2026-12-10T13:08:48.000Z"
+last_updated: "2026-12-11T08:53:49.000Z"
+# miscellaneous data source section
 coingecko_id: "xion-2"
-current_price: 0.086337
-market_cap: 10894259
-market_cap_rank: 994
-fully_diluted_valuation: 17267475
+current_price: 0.087444
+market_cap: 11033940
+market_cap_rank: 971
+fully_diluted_valuation: 17488871
 circulating_supply: 126182417.0
 total_supply: 200000000.0
 max_supply: null
 ath: 6.83
-ath_change_percentage: -98.73606
+ath_change_percentage: -98.71986
 ath_date: "2024-12-07T16:00:00.000Z"
 atl: 0.03205118
-atl_change_percentage: 169.37349
+atl_change_percentage: 172.82728
 atl_date: "2026-10-06T03:42:50.000Z"
 ---
 
