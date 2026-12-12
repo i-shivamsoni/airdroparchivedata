@@ -13,20 +13,21 @@ website: "https://app.hop.exchange/"
 ticker: "HOP"
 description: "A protocol for sending tokens across rollups and their shared layer-1 network in a quick and trustless manner."
 mis-data-source: "coingecko"
-last_updated: "2026-12-12T05:09:45.000Z"
+last_updated: "2026-12-12T19:24:26.000Z"
+# miscellaneous data source section
 coingecko_id: "hop-protocol"
-current_price: 0.00014269
-market_cap: 27549
-market_cap_rank: 7692
-fully_diluted_valuation: 142695
+current_price: 0.00014181
+market_cap: 27379
+market_cap_rank: 7707
+fully_diluted_valuation: 141814
 circulating_supply: 193059097.78555167
 total_supply: 1000000000.0
 max_supply: 1000000000.0
 ath: 0.297217
-ath_change_percentage: -99.95199
+ath_change_percentage: -99.95229
 ath_date: "2023-03-20T08:14:36.000Z"
 atl: 2.097e-05
-atl_change_percentage: 580.33073
+atl_change_percentage: 576.13355
 atl_date: "2026-12-08T17:51:10.000Z"
 ---
 

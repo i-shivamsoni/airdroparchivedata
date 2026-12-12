@@ -15,6 +15,7 @@ ticker: "YND"
 description: "YieldNest is a DeFi-native protocol focused on advanced yield strategies, community governance, and cross-chain expansion, with YND as its governance and utility token."
 mis-data-source: "coingecko"
 last_updated: "2026-12-06T14:54:24.000Z"
+# miscellaneous data source section
 coingecko_id: "yieldnest"
 current_price: 0.00015138
 market_cap: 0.0
