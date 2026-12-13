@@ -14,20 +14,21 @@ website: "https://antimatter.finance"
 ticker: "MATTER"
 description: "A hub for decentralized on-chain financial products, including DeFi derivatives and financial NFTs. Antimatter B2 is a low-gas BNB sidechain that facilitates Antimatter DApps."
 mis-data-source: "coingecko"
-last_updated: "2026-12-12T21:35:46.000Z"
+last_updated: "2026-12-13T11:49:46.000Z"
+# miscellaneous data source section
 coingecko_id: "antimatter"
-current_price: 0.00030649
-market_cap: 30649
-market_cap_rank: 7467
-fully_diluted_valuation: 30649
+current_price: 0.00029466
+market_cap: 29466
+market_cap_rank: 7542
+fully_diluted_valuation: 29466
 circulating_supply: 100000000.0
 total_supply: 100000000.0
 max_supply: null
 ath: 6.05
-ath_change_percentage: -99.99493
+ath_change_percentage: -99.99513
 ath_date: "2021-04-08T14:44:36.000Z"
 atl: 1.55258e-13
-atl_change_percentage: 197409605396.1998
+atl_change_percentage: 189787307778.41925
 atl_date: "2021-07-23T09:36:57.000Z"
 ---
 
