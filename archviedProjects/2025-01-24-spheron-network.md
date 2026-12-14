@@ -14,10 +14,11 @@ ticker: "SPON"
 description: "A decentralized programmable compute network designed to power autonomous AI agents."
 mis-data-source: "coingecko"
 last_updated: "2026-12-12T21:10:16.000Z"
+# miscellaneous data source section
 coingecko_id: "spheron-network"
 current_price: 0.00035208
 market_cap: 77492
-market_cap_rank: 5785
+market_cap_rank: 5792
 fully_diluted_valuation: 352077
 circulating_supply: 220100000.0
 total_supply: 1000000000.0

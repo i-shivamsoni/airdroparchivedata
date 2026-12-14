@@ -13,20 +13,21 @@ website: "https://immortalrising2.com"
 ticker: "IMT"
 description: "A blockchain-based idle RPG where players earn and trade assets through play-to-earn (P2E) mechanics, built on the Immutable zkEVM blockchain."
 mis-data-source: "coingecko"
-last_updated: "2026-12-13T11:49:46.000Z"
+last_updated: "2026-12-14T03:17:53.000Z"
+# miscellaneous data source section
 coingecko_id: "immortal-token"
-current_price: 0.00024328
-market_cap: 76429
-market_cap_rank: 5805
-fully_diluted_valuation: 243285
+current_price: 0.00024525
+market_cap: 77047
+market_cap_rank: 5800
+fully_diluted_valuation: 245254
 circulating_supply: 314153688.7456962
 total_supply: 1000000000.0
 max_supply: 1000000000.0
 ath: 0.670043
-ath_change_percentage: -99.96369
+ath_change_percentage: -99.9634
 ath_date: "2026-03-07T01:29:59.000Z"
 atl: 0.0002119
-atl_change_percentage: 14.81008
+atl_change_percentage: 15.73926
 atl_date: "2026-12-05T23:15:30.000Z"
 ---
 
