@@ -13,21 +13,20 @@ website: "https://velodrome.finance"
 ticker: "VELO"
 description: "The liquidity base-layer of the Optimism ecosystem, designed to optimize liquidity incentives and governance through the ve(3,3) model."
 mis-data-source: "coingecko"
-last_updated: "2026-12-14T03:17:53.000Z"
-# miscellaneous data source section
+last_updated: "2026-12-15T00:37:58.000Z"
 coingecko_id: "velodrome-finance"
-current_price: 0.01515674
-market_cap: 2549465
-market_cap_rank: 1892
-fully_diluted_valuation: 40651465
-circulating_supply: 168206745.01398373
-total_supply: 2682072575.8083963
+current_price: 0.0142971
+market_cap: 2398859
+market_cap_rank: 1923
+fully_diluted_valuation: 38345750
+circulating_supply: 167787020.19030666
+total_supply: 2682075111.418201
 max_supply: null
 ath: 0.407515
-ath_change_percentage: -96.28069
+ath_change_percentage: -96.49163
 ath_date: "2024-12-13T00:25:28.000Z"
 atl: 0.00557275
-atl_change_percentage: 171.97928
+atl_change_percentage: 156.55363
 atl_date: "2022-07-05T05:35:32.000Z"
 ---
 

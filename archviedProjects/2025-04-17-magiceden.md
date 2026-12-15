@@ -14,21 +14,20 @@ website: "https://magiceden.io/"
 ticker: "ME"
 description: "Magic Eden is a leading cross-chain NFT marketplace, rewarding active users with $ME tokens for staking and quest participation."
 mis-data-source: "coingecko"
-last_updated: "2026-12-14T03:17:53.000Z"
-# miscellaneous data source section
+last_updated: "2026-12-15T00:37:58.000Z"
 coingecko_id: "magic-eden"
-current_price: 0.02750148
-market_cap: 17516870
-market_cap_rank: 762
-fully_diluted_valuation: 27504458
+current_price: 0.02653912
+market_cap: 16901973
+market_cap_rank: 757
+fully_diluted_valuation: 26538965
 circulating_supply: 636867244.442978
-total_supply: 999989637.067677
+total_supply: 999989637.063076
 max_supply: 1000000000.0
 ath: 17.0
-ath_change_percentage: -99.83824
+ath_change_percentage: -99.8439
 ath_date: "2024-12-10T06:00:45.000Z"
 atl: 0.02336528
-atl_change_percentage: 17.70233
+atl_change_percentage: 13.5836
 atl_date: "2026-12-05T13:09:20.000Z"
 ---
 
