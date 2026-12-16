@@ -13,20 +13,21 @@ website: "https://exact.ly/"
 ticker: "EXA"
 description: "A decentralized credit market protocol built on Optimism (OP Mainnet) that allows users to lend and borrow assets efficiently."
 mis-data-source: "coingecko"
-last_updated: "2026-12-16T16:42:51.000Z"
+last_updated: "2026-12-16T23:44:52.000Z"
+# miscellaneous data source section
 coingecko_id: "exa"
-current_price: 0.058074
-market_cap: 320808
-market_cap_rank: 3769
-fully_diluted_valuation: 580742
-circulating_supply: 5524096.911016961
+current_price: 0.058079
+market_cap: 320801
+market_cap_rank: 3778
+fully_diluted_valuation: 580795
+circulating_supply: 5523478.494975598
 total_supply: 10000000.0
 max_supply: 10000000.0
 ath: 11.89
-ath_change_percentage: -99.51152
+ath_change_percentage: -99.51147
 ath_date: "2023-08-09T09:19:57.000Z"
 atl: 0.05408
-atl_change_percentage: 7.38631
+atl_change_percentage: 7.39608
 atl_date: "2026-12-04T22:56:30.000Z"
 ---
 

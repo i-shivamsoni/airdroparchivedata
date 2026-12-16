@@ -14,21 +14,22 @@ website: "https://singularityfinance.ai"
 ticker: "SFI"
 description: "Singularity Finance is a decentralized AI solutions platform that tokenizes AI compute power, bringing the Real World Asset (RWA) AI economy onchain while making AI solutions accessible to everyone."
 mis-data-source: "coingecko"
-last_updated: "2026-12-16T11:54:38.000Z"
+last_updated: "2026-12-16T23:44:52.000Z"
+# miscellaneous data source section
 coingecko_id: "singularity-finance"
-current_price: 0.00166119
-market_cap: 346270
-market_cap_rank: 3677
-fully_diluted_valuation: 830596
+current_price: 0.00163626
+market_cap: 341074
+market_cap_rank: 3714
+fully_diluted_valuation: 818132
 circulating_supply: 208446759.7824778
 total_supply: 500000000.0
 max_supply: 500000000.0
 ath: 0.204218
-ath_change_percentage: -99.18656
+ath_change_percentage: -99.19877
 ath_date: "2025-02-10T03:32:04.000Z"
-atl: 0.00160476
-atl_change_percentage: 3.51622
-atl_date: "2026-12-04T23:16:20.000Z"
+atl: 0.00158307
+atl_change_percentage: 3.36033
+atl_date: "2026-12-16T17:06:40.000Z"
 ---
 
 ## Airdrop Details
