@@ -14,21 +14,20 @@ website: "https://equilibrefinance.com/"
 ticker: "VARA"
 description: "A decentralized finance (DeFi) platform built on the Kava network, leveraging ve(3,3) AMMs and concentrated liquidity models."
 mis-data-source: "coingecko"
-last_updated: "2026-12-15T00:37:58.000Z"
-# miscellaneous data source section
+last_updated: "2026-12-16T01:54:55.000Z"
 coingecko_id: "vara-network"
-current_price: 0.00033232
-market_cap: 1903617
-market_cap_rank: 2080
-fully_diluted_valuation: 3324866
+current_price: 0.00033988
+market_cap: 1946870
+market_cap_rank: 2063
+fully_diluted_valuation: 3400412
 circulating_supply: 5728223288.0
 total_supply: 10004940847.0
 max_supply: null
 ath: 0.27007
-ath_change_percentage: -99.87695
+ath_change_percentage: -99.87415
 ath_date: "2023-09-20T22:55:36.000Z"
 atl: 0.00030448
-atl_change_percentage: 9.14446
+atl_change_percentage: 11.62502
 atl_date: "2026-12-05T03:06:30.000Z"
 ---
 

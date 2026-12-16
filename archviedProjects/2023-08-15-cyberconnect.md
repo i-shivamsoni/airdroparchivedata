@@ -15,21 +15,22 @@ website: "https://cyber.co"
 ticker: "CYBER"
 description: "A decentralized web3 social network that enables users to own their digital identities, content, connections, and interactions."
 mis-data-source: "coingecko"
-last_updated: "2026-12-15T00:37:58.000Z"
+last_updated: "2026-12-16T01:54:55.000Z"
+# miscellaneous data source section
 coingecko_id: "cyberconnect"
-current_price: 0.151405
-market_cap: 9252130
-market_cap_rank: 1079
-fully_diluted_valuation: 15148866
+current_price: 0.153651
+market_cap: 9379127
+market_cap_rank: 1059
+fully_diluted_valuation: 15356804
 circulating_supply: 61074734.21333333
 total_supply: 100000000.0
 max_supply: 100000000.0
 ath: 15.79
-ath_change_percentage: -99.041
+ath_change_percentage: -99.02678
 ath_date: "2023-09-01T14:25:07.000Z"
-atl: 0.15029
-atl_change_percentage: 0.74213
-atl_date: "2026-12-05T16:08:10.000Z"
+atl: 0.148696
+atl_change_percentage: 3.33203
+atl_date: "2026-12-15T08:01:20.000Z"
 ---
 
 ## Airdrop Details

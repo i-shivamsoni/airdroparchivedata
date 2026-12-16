@@ -14,21 +14,22 @@ website: "https://gameswift.io"
 ticker: "GSWIFT"
 description: "GameSwift is a comprehensive ecosystem designed to facilitate and promote Web3 gaming, offering a modular blockchain optimized for gaming applications and a platform for game developers and players."
 mis-data-source: "coingecko"
-last_updated: "2026-12-15T00:37:58.000Z"
+last_updated: "2026-12-16T01:54:55.000Z"
+# miscellaneous data source section
 coingecko_id: "gameswift"
-current_price: 0.00022238
-market_cap: 105382
-market_cap_rank: 5253
-fully_diluted_valuation: 171431
+current_price: 0.00022232
+market_cap: 105349
+market_cap_rank: 5245
+fully_diluted_valuation: 171376
 circulating_supply: 473883615.9347109
 total_supply: 770890340.6108955
 max_supply: 1396500000.0
 ath: 0.809962
-ath_change_percentage: -99.97254
+ath_change_percentage: -99.97255
 ath_date: "2024-03-04T02:01:32.000Z"
-atl: 0.00021996
-atl_change_percentage: 1.10114
-atl_date: "2026-12-09T03:29:30.000Z"
+atl: 0.00021974
+atl_change_percentage: 1.1762
+atl_date: "2026-12-15T08:26:20.000Z"
 ---
 
 ## Airdrop Details

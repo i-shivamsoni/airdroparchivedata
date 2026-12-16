@@ -13,21 +13,22 @@ website: "https://spartadex.io/"
 ticker: "SPARTA"
 description: "SpartaDEX is a gamified decentralized exchange (DEX) operating on the Arbitrum network. It uniquely combines gaming elements with DeFi protocols, offering users advanced monetization opportunities and an engaging experience."
 mis-data-source: "coingecko"
-last_updated: "2026-12-07T22:46:19.000Z"
+last_updated: "2026-12-15T22:49:07.000Z"
+# miscellaneous data source section
 coingecko_id: "spartadex"
-current_price: 0.00099668
-market_cap: 39589
-market_cap_rank: 6917
-fully_diluted_valuation: 39589
+current_price: 0.00099628
+market_cap: 39573
+market_cap_rank: 6882
+fully_diluted_valuation: 39573
 circulating_supply: 39720895.81230459
 total_supply: 39720895.81230459
 max_supply: 39720895.81230459
 ath: 1.3
-ath_change_percentage: -99.92356
+ath_change_percentage: -99.92359
 ath_date: "2023-12-16T05:10:48.000Z"
-atl: 0.00099643
-atl_change_percentage: 0.02457
-atl_date: "2026-12-07T14:54:30.000Z"
+atl: 0.00099609
+atl_change_percentage: 0.0194
+atl_date: "2026-12-15T15:33:40.000Z"
 ---
 
 ## Airdrop Details
