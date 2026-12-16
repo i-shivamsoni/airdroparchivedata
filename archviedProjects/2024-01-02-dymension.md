@@ -15,21 +15,22 @@ website: "https://dymension.xyz/"
 ticker: "DYM"
 description: "A modular blockchain protocol designed to enhance scalability and interoperability by enabling the deployment of RollApps—application-specific rollups—on its network."
 mis-data-source: "coingecko"
-last_updated: "2026-12-16T01:54:55.000Z"
+last_updated: "2026-12-16T16:42:51.000Z"
+# miscellaneous data source section
 coingecko_id: "dymension"
-current_price: 0.00794817
-market_cap: 5816783
-market_cap_rank: 1331
-fully_diluted_valuation: 8550285
-circulating_supply: 731739487.0
-total_supply: 1075608527.0
+current_price: 0.00727599
+market_cap: 5329678
+market_cap_rank: 1377
+fully_diluted_valuation: 7826325
+circulating_supply: 732501575.0
+total_supply: 1075636358.0
 max_supply: null
 ath: 8.5
-ath_change_percentage: -99.90652
+ath_change_percentage: -99.91442
 ath_date: "2024-02-14T06:29:43.000Z"
-atl: 0.00749949
-atl_change_percentage: 5.98276
-atl_date: "2026-12-15T15:15:20.000Z"
+atl: 0.0072517
+atl_change_percentage: 0.33506
+atl_date: "2026-12-16T15:26:40.000Z"
 ---
 
 ## Airdrop Details

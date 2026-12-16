@@ -14,21 +14,20 @@ website: "https://www.privasea.ai/"
 ticker: "PRAI"
 description: "Privasea AI is a privacy-focused AI platform that rewards long-term community engagement through a unique token distribution mechanism that incentivizes patient participation."
 mis-data-source: "coingecko"
-last_updated: "2026-12-16T01:54:55.000Z"
-# miscellaneous data source section
+last_updated: "2026-12-16T16:42:51.000Z"
 coingecko_id: "privasea-ai"
-current_price: 0.00050576
-market_cap: 104206
-market_cap_rank: 5265
-fully_diluted_valuation: 505765
+current_price: 0.00050786
+market_cap: 104637
+market_cap_rank: 5218
+fully_diluted_valuation: 507861
 circulating_supply: 206035500.0
 total_supply: 1000000000.0
 max_supply: 1000000000.0
 ath: 0.096207
-ath_change_percentage: -99.4743
+ath_change_percentage: -99.47212
 ath_date: "2025-05-14T07:26:47.000Z"
 atl: 0.00033505
-atl_change_percentage: 50.94918
+atl_change_percentage: 51.57562
 atl_date: "2026-10-05T12:44:10.000Z"
 ---
 

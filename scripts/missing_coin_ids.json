@@ -144,6 +144,10 @@
     "reason": "not_found_in_coingecko"
   },
   {
+    "id": "giza",
+    "reason": "not_found_in_coingecko"
+  },
+  {
     "id": "penpad-token",
     "reason": "not_found_in_coingecko"
   },
