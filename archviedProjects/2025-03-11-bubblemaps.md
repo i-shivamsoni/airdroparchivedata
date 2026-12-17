@@ -13,21 +13,20 @@ website: "https://bubblemaps.io"
 ticker: "BMT"
 description: "Bubblemaps is the first supply auditing tool for DeFi tokens and NFTs, utilizing unique and colorful bubbles to simplify on-chain data analysis."
 mis-data-source: "coingecko"
-last_updated: "2026-12-17T04:44:55.000Z"
-# miscellaneous data source section
+last_updated: "2026-12-17T12:24:58.000Z"
 coingecko_id: "bubblemaps"
-current_price: 0.01327058
-market_cap: 10452173
-market_cap_rank: 996
-fully_diluted_valuation: 13260741
-circulating_supply: 788204338.0
+current_price: 0.01346159
+market_cap: 10622334
+market_cap_rank: 991
+fully_diluted_valuation: 13465629
+circulating_supply: 788848000.0
 total_supply: 1000000000.0
 max_supply: 1000000000.0
 ath: 0.317341
-ath_change_percentage: -95.81819
+ath_change_percentage: -95.758
 ath_date: "2025-03-18T07:20:52.000Z"
 atl: 0.01087138
-atl_change_percentage: 22.06897
+atl_change_percentage: 23.82599
 atl_date: "2026-07-29T21:06:20.000Z"
 ---
 
