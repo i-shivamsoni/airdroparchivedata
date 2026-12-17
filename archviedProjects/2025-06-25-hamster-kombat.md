@@ -13,20 +13,21 @@ website: "https://hamsterkombat.io/"
 ticker: "HMSTR"
 description: "Hamster Kombat is a Telegram-based crypto exchange CEO simulator game with 300 million players, aiming to onboard 1 billion Web2 users into Web3 through gamified social and financial activities."
 mis-data-source: "coingecko"
-last_updated: "2026-12-17T12:24:58.000Z"
+last_updated: "2026-12-17T21:47:56.000Z"
+# miscellaneous data source section
 coingecko_id: "hamster-kombat"
-current_price: 9.728e-05
-market_cap: 6263355
-market_cap_rank: 1311
-fully_diluted_valuation: 9729484
+current_price: 9.808e-05
+market_cap: 6313214
+market_cap_rank: 1315
+fully_diluted_valuation: 9806935
 circulating_supply: 64375000000.0
 total_supply: 100000000000.0
 max_supply: 100000000000.0
 ath: 0.00722201
-ath_change_percentage: -98.65307
+ath_change_percentage: -98.64195
 ath_date: "2024-09-26T18:01:16.000Z"
 atl: 7.888e-05
-atl_change_percentage: 23.31798
+atl_change_percentage: 24.33546
 atl_date: "2026-12-04T23:09:50.000Z"
 ---
 

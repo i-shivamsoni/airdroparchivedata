@@ -13,21 +13,20 @@ website: "https://app.oogabooga.io"
 ticker: "OOGA"
 description: "A decentralized exchange on Berachain that rewards active traders and community members through a fee-based airdrop system, with special recognition for early testnet participants."
 mis-data-source: "coingecko"
-last_updated: "2026-12-17T12:24:58.000Z"
-# miscellaneous data source section
+last_updated: "2026-12-17T19:51:13.000Z"
 coingecko_id: "ooga-booga"
-current_price: 0.00032542
-market_cap: 9232.0
-market_cap_rank: 10026
-fully_diluted_valuation: 30417
-circulating_supply: 28364805.112830304
-total_supply: 93454344.54186764
+current_price: 0.00033667
+market_cap: 9546.71
+market_cap_rank: 9980
+fully_diluted_valuation: 31461
+circulating_supply: 28356086.28547298
+total_supply: 93445625.71451032
 max_supply: 100000000.0
 ath: 0.525065
-ath_change_percentage: -99.93802
+ath_change_percentage: -99.93588
 ath_date: "2025-09-14T06:09:47.000Z"
 atl: 0.00028505
-atl_change_percentage: 14.1613
+atl_change_percentage: 18.1081
 atl_date: "2026-12-05T15:54:00.000Z"
 ---
 
