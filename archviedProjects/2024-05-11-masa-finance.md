@@ -14,10 +14,11 @@ ticker: "MASA"
 description: "A decentralized identity and data platform focused on Web3 credit scoring and on-chain reputation."
 mis-data-source: "coingecko"
 last_updated: "2026-12-13T11:01:50.000Z"
+# miscellaneous data source section
 coingecko_id: "masa-finance"
 current_price: 5.769e-05
 market_cap: 66238
-market_cap_rank: 6002
+market_cap_rank: 6021
 fully_diluted_valuation: 84666
 circulating_supply: 1148113400.301587
 total_supply: 1467521249.1547818
