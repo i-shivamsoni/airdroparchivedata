@@ -13,21 +13,20 @@ website: "https://amnis.finance/"
 ticker: "AMI"
 description: "The top liquid staking protocol on Aptos, empowering APT holders to maximize returns while maintaining liquidity."
 mis-data-source: "coingecko"
-last_updated: "2026-12-18T04:01:54.000Z"
-# miscellaneous data source section
+last_updated: "2026-12-18T11:59:53.000Z"
 coingecko_id: "ami"
-current_price: 0.00054199
-market_cap: 357875
-market_cap_rank: 3687
-fully_diluted_valuation: 542692
+current_price: 0.00054103
+market_cap: 356780
+market_cap_rank: 3701
+fully_diluted_valuation: 541032
 circulating_supply: 659444444.4444444
 total_supply: 1000000000.0
 max_supply: 1000000000.0
 ath: 0.136987
-ath_change_percentage: -99.60435
+ath_change_percentage: -99.60505
 ath_date: "2025-06-25T15:35:31.000Z"
 atl: 0.00042807
-atl_change_percentage: 26.61449
+atl_change_percentage: 26.38986
 atl_date: "2026-11-14T14:29:10.000Z"
 ---
 
