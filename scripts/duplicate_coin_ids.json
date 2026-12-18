@@ -1,22 +1,6 @@
 [
   {
-    "id": "zeta",
-    "count": 2
-  },
-  {
-    "id": "jupiter",
-    "count": 2
-  },
-  {
-    "id": "unlockprotocoltoken",
-    "count": 2
-  },
-  {
-    "id": "yieldnest",
-    "count": 2
-  },
-  {
-    "id": "ethena",
+    "id": "eigenlayer",
     "count": 2
   },
   {
@@ -24,7 +8,11 @@
     "count": 2
   },
   {
-    "id": "ref-finance",
+    "id": "arkham",
+    "count": 2
+  },
+  {
+    "id": "yieldnest",
     "count": 2
   },
   {
@@ -32,7 +20,15 @@
     "count": 2
   },
   {
-    "id": "eigenlayer",
+    "id": "zeta",
+    "count": 2
+  },
+  {
+    "id": "ethena",
+    "count": 2
+  },
+  {
+    "id": "jupiter",
     "count": 2
   },
   {
@@ -40,11 +36,15 @@
     "count": 2
   },
   {
-    "id": "uniswap",
+    "id": "ref-finance",
     "count": 2
   },
   {
-    "id": "arkham",
+    "id": "unlockprotocoltoken",
+    "count": 2
+  },
+  {
+    "id": "uniswap",
     "count": 2
   }
 ]
