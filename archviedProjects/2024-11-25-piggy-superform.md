@@ -13,20 +13,21 @@ website: "https://www.superform.xyz/"
 ticker: "PIGGY"
 description: "A DeFi yield marketplace optimizing on-chain wealth by providing users access to diverse yield opportunities across multiple blockchains."
 mis-data-source: "coingecko"
-last_updated: "2026-12-19T11:30:55.000Z"
+last_updated: "2026-12-19T16:32:56.000Z"
+# miscellaneous data source section
 coingecko_id: "piggy-2"
-current_price: 1.73e-06
-market_cap: 108960
-market_cap_rank: 5304
-fully_diluted_valuation: 108960
+current_price: 1.72e-06
+market_cap: 108442
+market_cap_rank: 5318
+fully_diluted_valuation: 108442
 circulating_supply: 63123637092.72057
 total_supply: 63123637092.72057
 max_supply: 69000000000.0
 ath: 5.825e-05
-ath_change_percentage: -97.03683
+ath_change_percentage: -97.05082
 ath_date: "2024-12-23T17:36:44.000Z"
 atl: 6.98238e-07
-atl_change_percentage: 147.21285
+atl_change_percentage: 146.04544
 atl_date: "2026-03-11T23:19:00.000Z"
 ---
 
