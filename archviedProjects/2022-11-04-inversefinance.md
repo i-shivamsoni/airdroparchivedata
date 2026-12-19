@@ -13,20 +13,21 @@ website: "https://www.inverse.finance"
 ticker: "DBR"
 description: "A decentralized finance (DeFi) platform offering lending and borrowing solutions, including the DOLA stablecoin and DBR borrowing rights."
 mis-data-source: "coingecko"
-last_updated: "2026-12-18T21:36:46.000Z"
+last_updated: "2026-12-19T03:57:56.000Z"
+# miscellaneous data source section
 coingecko_id: "inverse-finance"
-current_price: 3.89
-market_cap: 2772445
-market_cap_rank: 1838
-fully_diluted_valuation: 2826499
+current_price: 3.95
+market_cap: 2816013
+market_cap_rank: 1839
+fully_diluted_valuation: 2870917
 circulating_supply: 713096.7733067521
 total_supply: 727000.0
 max_supply: null
 ath: 2075.09
-ath_change_percentage: -99.81264
+ath_change_percentage: -99.8097
 ath_date: "2021-03-06T16:55:13.000Z"
 atl: 3.75
-atl_change_percentage: 3.73641
+atl_change_percentage: 5.36662
 atl_date: "2026-12-16T17:00:50.000Z"
 ---
 
