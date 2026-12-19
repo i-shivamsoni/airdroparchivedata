@@ -13,20 +13,21 @@ website: "https://redstone.finance"
 ticker: "RED"
 description: "A modular blockchain oracle providing secure and scalable data feeds"
 mis-data-source: "coingecko"
-last_updated: "2026-12-19T03:57:56.000Z"
+last_updated: "2026-12-19T11:30:55.000Z"
+# miscellaneous data source section
 coingecko_id: "redstone-oracles"
-current_price: 0.080471
-market_cap: 49238776
-market_cap_rank: 387
-fully_diluted_valuation: 80471144
+current_price: 0.079052
+market_cap: 48308767
+market_cap_rank: 391
+fully_diluted_valuation: 78951227
 circulating_supply: 611881144.0
 total_supply: 1000000000.0
 max_supply: 1000000000.0
 ath: 0.932461
-ath_change_percentage: -91.37002
+ath_change_percentage: -91.52218
 ath_date: "2025-03-06T04:36:56.000Z"
 atl: 0.065989
-atl_change_percentage: 21.94678
+atl_change_percentage: 19.79672
 atl_date: "2026-12-15T08:30:10.000Z"
 ---
 

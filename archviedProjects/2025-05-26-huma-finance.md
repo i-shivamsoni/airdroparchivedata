@@ -22,20 +22,21 @@ website: "https://huma.finance/"
 ticker: "HUMA"
 description: "Huma Finance is a decentralized payfi protocol that has facilitated over $4.4 billion in payfi transactions, focusing on bringing real yield on-chain through its ecosystem partners."
 mis-data-source: "coingecko"
-last_updated: "2026-12-19T03:57:56.000Z"
+last_updated: "2026-12-19T11:30:55.000Z"
+# miscellaneous data source section
 coingecko_id: "huma-finance"
-current_price: 0.00511324
-market_cap: 8862949
-market_cap_rank: 1122
-fully_diluted_valuation: 51132398
+current_price: 0.00508958
+market_cap: 8820601
+market_cap_rank: 1126
+fully_diluted_valuation: 50888081
 circulating_supply: 1733333333.0
 total_supply: 10000000000.0
 max_supply: 10000000000.0
 ath: 0.115647
-ath_change_percentage: -95.57857
+ath_change_percentage: -95.59902
 ath_date: "2025-05-26T04:20:35.000Z"
 atl: 0.00443951
-atl_change_percentage: 15.17576
+atl_change_percentage: 14.64288
 atl_date: "2026-12-16T17:39:20.000Z"
 ---
 

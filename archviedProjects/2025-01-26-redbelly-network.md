@@ -14,20 +14,21 @@ website: "https://redbelly.network"
 ticker: "RBNT"
 description: "Redbelly Network is a blockchain platform designed for real-world asset (RWA) tokenization, offering security, scalability, and compliance for financial applications."
 mis-data-source: "coingecko"
-last_updated: "2026-12-19T03:57:56.000Z"
+last_updated: "2026-12-19T11:30:55.000Z"
+# miscellaneous data source section
 coingecko_id: "redbelly-network-token"
-current_price: 0.00161943
-market_cap: 4905137
-market_cap_rank: 1458
-fully_diluted_valuation: 16194284
-circulating_supply: 3028930811.2098
+current_price: 0.00163214
+market_cap: 4942375
+market_cap_rank: 1452
+fully_diluted_valuation: 16317208
+circulating_supply: 3028934117.7636
 total_supply: 10000000000.0
 max_supply: 10000000000.0
 ath: 0.483622
-ath_change_percentage: -99.66515
+ath_change_percentage: -99.66252
 ath_date: "2024-12-25T22:20:29.000Z"
 atl: 0.00143446
-atl_change_percentage: 12.89498
+atl_change_percentage: 13.78125
 atl_date: "2026-10-31T14:22:20.000Z"
 ---
 

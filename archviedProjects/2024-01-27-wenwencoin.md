@@ -13,20 +13,21 @@ website: "https://wenwencoin.com/"
 ticker: "WEN"
 description: "A community coin debuting on Solana alongside a new NFT standard, WNS 0.0."
 mis-data-source: "coingecko"
-last_updated: "2026-12-19T03:57:56.000Z"
+last_updated: "2026-12-19T11:30:55.000Z"
+# miscellaneous data source section
 coingecko_id: "wen-4"
-current_price: 4.61e-06
-market_cap: 3357225
-market_cap_rank: 1713
-fully_diluted_valuation: 3357225
+current_price: 4.66e-06
+market_cap: 3366622
+market_cap_rank: 1702
+fully_diluted_valuation: 3366622
 circulating_supply: 727550459619.8506
 total_supply: 727550459619.8506
 max_supply: 1000000000000.0
 ath: 0.00051049
-ath_change_percentage: -99.09608
+ath_change_percentage: -99.08713
 ath_date: "2024-03-27T03:00:20.000Z"
 atl: 2.67e-06
-atl_change_percentage: 72.9587
+atl_change_percentage: 74.67072
 atl_date: "2026-08-19T01:44:40.000Z"
 ---
 

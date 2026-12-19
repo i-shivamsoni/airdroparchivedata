@@ -15,20 +15,21 @@ website: "https://polyhedra.network"
 ticker: "ZKJ"
 description: "Polyhedra Network is building a Web3 infrastructure focusing on interoperability, scalability, and privacy using advanced zero-knowledge proof (ZKP) technology. Their flagship invention, zkBridge, transforms blockchain interoperability by enabling secure, fast, and trustless cross-chain transactions."
 mis-data-source: "coingecko"
-last_updated: "2026-12-19T03:57:56.000Z"
+last_updated: "2026-12-19T11:30:55.000Z"
+# miscellaneous data source section
 coingecko_id: "polyhedra-network"
-current_price: 0.00202198
-market_cap: 1466104
-market_cap_rank: 2338
-fully_diluted_valuation: 2021981
+current_price: 0.00209274
+market_cap: 1513667
+market_cap_rank: 2322
+fully_diluted_valuation: 2087577
 circulating_supply: 725083333.0
 total_supply: 1000000000.0
 max_supply: 1000000000.0
 ath: 4.01
-ath_change_percentage: -99.94957
+ath_change_percentage: -99.94781
 ath_date: "2024-03-19T02:00:53.000Z"
 atl: 0.00168974
-atl_change_percentage: 19.66191
+atl_change_percentage: 23.8496
 atl_date: "2026-12-05T06:10:50.000Z"
 ---
 
