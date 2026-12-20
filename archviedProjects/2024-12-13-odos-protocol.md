@@ -14,7 +14,6 @@ ticker: "ODOS"
 description: "A DeFi protocol optimizing token swaps and trades with advanced routing and aggregation mechanisms."
 mis-data-source: "coingecko"
 last_updated: "2026-12-15T02:04:16.000Z"
-# miscellaneous data source section
 coingecko_id: "odos"
 current_price: 1e-06
 market_cap: 1601.14

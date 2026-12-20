@@ -14,20 +14,21 @@ website: "https://www.monprotocol.ai"
 ticker: "MON"
 description: "A social and gaming questing platform rewarding participants based on engagement, referrals, and gaming/social impact."
 mis-data-source: "coingecko"
-last_updated: "2026-12-20T13:29:15.000Z"
+last_updated: "2026-12-20T21:06:58.000Z"
+# miscellaneous data source section
 coingecko_id: "mon-protocol"
-current_price: 0.00013548
-market_cap: 87654
-market_cap_rank: 5645
-fully_diluted_valuation: 87654
+current_price: 0.00018237
+market_cap: 117921
+market_cap_rank: 5186
+fully_diluted_valuation: 117921
 circulating_supply: 646985591.5548567
 total_supply: 646985591.62819
 max_supply: 1000000000.0
 ath: 0.686349
-ath_change_percentage: -99.98026
+ath_change_percentage: -99.97343
 ath_date: "2024-05-27T02:01:13.000Z"
 atl: 9.48e-05
-atl_change_percentage: 42.91464
+atl_change_percentage: 92.37845
 atl_date: "2026-12-03T11:11:30.000Z"
 ---
 

@@ -14,20 +14,21 @@ website: "https://www.indexcoop.com"
 ticker: "INDEX"
 description: "A decentralized autonomous organization (DAO) focused on launching and maintaining crypto index products to facilitate access to crypto markets."
 mis-data-source: "coingecko"
-last_updated: "2026-12-20T16:51:56.000Z"
+last_updated: "2026-12-20T21:06:58.000Z"
+# miscellaneous data source section
 coingecko_id: "index-cooperative"
-current_price: 0.159396
-market_cap: 1127070
-market_cap_rank: 2573
-fully_diluted_valuation: 1434562
+current_price: 0.162701
+market_cap: 1133623
+market_cap_rank: 2565
+fully_diluted_valuation: 1442902
 circulating_supply: 7070891.382655573
 total_supply: 8999999.974034376
 max_supply: 10000000.0
 ath: 67.08
-ath_change_percentage: -99.76237
+ath_change_percentage: -99.75744
 ath_date: "2021-05-08T19:51:28.000Z"
 atl: 0.128103
-atl_change_percentage: 24.42761
+atl_change_percentage: 27.00741
 atl_date: "2026-12-05T16:37:10.000Z"
 ---
 

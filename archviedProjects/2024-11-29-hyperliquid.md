@@ -14,20 +14,21 @@ website: "https://app.hyperliquid.xyz/trade"
 ticker: "HYPE"
 description: "A decentralized trading platform offering high-performance perpetual futures trading and innovative DeFi solutions."
 mis-data-source: "coingecko"
-last_updated: "2026-12-20T16:51:56.000Z"
+last_updated: "2026-12-20T21:06:58.000Z"
+# miscellaneous data source section
 coingecko_id: "hyperliquid"
-current_price: 65.81
-market_cap: 15486737104
+current_price: 67.46
+market_cap: 15874173990
 market_cap_rank: 10
-fully_diluted_valuation: 62397081070
-circulating_supply: 235317396.69819677
-total_supply: 948109248.5692626
+fully_diluted_valuation: 63958576381
+circulating_supply: 235315015.10819674
+total_supply: 948106866.9792626
 max_supply: 1000000000.0
 ath: 97.96
-ath_change_percentage: -32.81933
+ath_change_percentage: -31.14057
 ath_date: "2026-09-23T05:16:50.000Z"
 atl: 3.81
-atl_change_percentage: 1627.92398
+atl_change_percentage: 1671.1028
 atl_date: "2024-11-29T01:30:30.000Z"
 ---
 
