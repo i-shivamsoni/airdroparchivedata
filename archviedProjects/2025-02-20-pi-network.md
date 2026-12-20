@@ -14,20 +14,21 @@ website: "https://minepi.com/"
 ticker: "PI"
 description: "A decentralized cryptocurrency network focused on mobile mining and peer-to-peer transactions."
 mis-data-source: "coingecko"
-last_updated: "2026-12-20T03:45:56.000Z"
+last_updated: "2026-12-20T11:39:50.000Z"
+# miscellaneous data source section
 coingecko_id: "pi-network"
-current_price: 0.051322
-market_cap: 589855688
-market_cap_rank: 88
-fully_diluted_valuation: 907470289
-circulating_supply: 11493024995.083918
-total_supply: 17681576915.513718
+current_price: 0.051906
+market_cap: 596562233
+market_cap_rank: 87
+fully_diluted_valuation: 917788044
+circulating_supply: 11493025401.783916
+total_supply: 17681577404.006023
 max_supply: 100000000000.0
 ath: 2.99
-ath_change_percentage: -98.28219
+ath_change_percentage: -98.26261
 ath_date: "2025-02-26T08:41:03.000Z"
 atl: 0.04354513
-atl_change_percentage: 17.85843
+atl_change_percentage: 19.20152
 atl_date: "2026-12-04T23:09:50.000Z"
 ---
 
