@@ -13,21 +13,20 @@ website: "https://dappradar.com/"
 ticker: "RADAR"
 description: "A leading dapp discovery platform that provides analytics and tracking for decentralized applications across multiple blockchains."
 mis-data-source: "coingecko"
-last_updated: "2026-12-19T20:53:58.000Z"
-# miscellaneous data source section
+last_updated: "2026-12-20T01:19:21.000Z"
 coingecko_id: "dappradar"
-current_price: 9.42e-06
-market_cap: 28140
-market_cap_rank: 7680
-fully_diluted_valuation: 94171
+current_price: 9.49e-06
+market_cap: 28371
+market_cap_rank: 7666
+fully_diluted_valuation: 94943
 circulating_supply: 2988159152.33601
 total_supply: 10000000000.0
 max_supply: 10000000000.0
 ath: 0.057067
-ath_change_percentage: -99.9835
+ath_change_percentage: -99.98336
 ath_date: "2021-12-22T18:19:01.000Z"
 atl: 8.12e-06
-atl_change_percentage: 15.91863
+atl_change_percentage: 16.86918
 atl_date: "2026-12-15T06:42:20.000Z"
 ---
 

@@ -14,10 +14,11 @@ ticker: "BUT"
 description: "A next-generation Liquidity Layer on the Sui Network, allowing users to mint $BUCK stablecoin by locking assets as collateral, while unlocking opportunities for yield generation and leveraged liquidity."
 mis-data-source: "coingecko"
 last_updated: "2026-12-19T15:21:48.000Z"
+# miscellaneous data source section
 coingecko_id: "bucket-token"
 current_price: 0.00026099
 market_cap: 110244
-market_cap_rank: 5279
+market_cap_rank: 5280
 fully_diluted_valuation: 260987
 circulating_supply: 422412117.06
 total_supply: 1000000000.0
