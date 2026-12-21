@@ -13,13 +13,12 @@ website: "https://looksrare.org"
 ticker: "LOOKS"
 description: "A decentralized NFT marketplace that rewards users for trading and staking."
 mis-data-source: "coingecko"
-last_updated: "2026-12-21T04:05:59.000Z"
-# miscellaneous data source section
+last_updated: "2026-12-21T14:18:54.000Z"
 coingecko_id: "looksrare"
-current_price: 3.545e-05
-market_cap: 35203
-market_cap_rank: 7173
-fully_diluted_valuation: 35203
+current_price: 3.543e-05
+market_cap: 35175
+market_cap_rank: 7152
+fully_diluted_valuation: 35175
 circulating_supply: 992799130.492911
 total_supply: 992799130.492911
 max_supply: 1000000000.0
@@ -27,7 +26,7 @@ ath: 7.1
 ath_change_percentage: -99.9995
 ath_date: "2022-01-20T11:30:02.000Z"
 atl: 2.79e-05
-atl_change_percentage: 27.0929
+atl_change_percentage: 27.01067
 atl_date: "2026-12-19T19:12:30.000Z"
 ---
 

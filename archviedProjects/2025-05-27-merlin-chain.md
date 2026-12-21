@@ -16,20 +16,21 @@ website: "https://merlinchain.io"
 ticker: "MERL"
 description: "Merlin Chain is a native Bitcoin Layer2 committed to empowering Bitcoin's native assets, protocols, and products on Layer1 through its Layer2 network, integrating ZK-Rollup network, decentralized oracle network, and on-chain BTC fraud proof modules."
 mis-data-source: "coingecko"
-last_updated: "2026-12-21T04:05:59.000Z"
+last_updated: "2026-12-21T14:18:54.000Z"
+# miscellaneous data source section
 coingecko_id: "merlin-chain"
-current_price: 0.02576066
-market_cap: 38832751
-market_cap_rank: 434
-fully_diluted_valuation: 54110569
+current_price: 0.02560754
+market_cap: 38592522
+market_cap_rank: 436
+fully_diluted_valuation: 53775828
 circulating_supply: 1507076672.0
 total_supply: 2100000000.0
 max_supply: 2100000000.0
 ath: 1.45
-ath_change_percentage: -98.22342
+ath_change_percentage: -98.23398
 ath_date: "2024-04-19T03:41:13.000Z"
 atl: 0.01571843
-atl_change_percentage: 63.88818
+atl_change_percentage: 62.91404
 atl_date: "2026-06-26T02:15:10.000Z"
 ---
 

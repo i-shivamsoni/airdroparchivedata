@@ -13,20 +13,21 @@ website: "http://airdrop.solana.id"
 ticker: "SOLID"
 description: "A decentralized identity system built on Solana that rewards users based on their on-chain activity."
 mis-data-source: "coingecko"
-last_updated: "2026-12-21T04:05:59.000Z"
+last_updated: "2026-12-21T14:18:54.000Z"
+# miscellaneous data source section
 coingecko_id: "solid"
-current_price: 4.274e-05
-market_cap: 31376
-market_cap_rank: 7446
-fully_diluted_valuation: 11206.74
+current_price: 4.161e-05
+market_cap: 30550
+market_cap_rank: 7475
+fully_diluted_valuation: 10911.55
 circulating_supply: 734142676.6937846
 total_supply: 262216246.19096708
 max_supply: 1000000000.0
 ath: 0.01632385
-ath_change_percentage: -99.73818
+ath_change_percentage: -99.74508
 ath_date: "2025-02-14T10:14:14.000Z"
 atl: 4.095e-05
-atl_change_percentage: 4.38143
+atl_change_percentage: 1.63004
 atl_date: "2026-12-16T18:11:10.000Z"
 ---
 
