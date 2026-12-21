@@ -13,20 +13,21 @@ website: "https://thetanuts.finance"
 ticker: "NUTS"
 description: "A decentralized on-chain options protocol offering structured yield vaults and innovative financial instruments for DeFi users."
 mis-data-source: "coingecko"
-last_updated: "2026-12-20T21:06:58.000Z"
+last_updated: "2026-12-21T04:05:59.000Z"
+# miscellaneous data source section
 coingecko_id: "thetanuts-finance"
-current_price: 0.00091639
-market_cap: 2893363
-market_cap_rank: 1814
-fully_diluted_valuation: 9163865
+current_price: 0.00091161
+market_cap: 2878131
+market_cap_rank: 1805
+fully_diluted_valuation: 9115623
 circulating_supply: 3157360852.0190196
 total_supply: 10000000000.0
 max_supply: 10000000000.0
 ath: 0.0407299
-ath_change_percentage: -97.75009
+ath_change_percentage: -97.76182
 ath_date: "2024-05-20T02:02:20.000Z"
 atl: 0.00086343
-atl_change_percentage: 6.13315
+atl_change_percentage: 5.57969
 atl_date: "2026-10-03T16:36:50.000Z"
 ---
 

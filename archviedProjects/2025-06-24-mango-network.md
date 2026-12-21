@@ -15,20 +15,21 @@ website: "https://mangonet.io/"
 ticker: "MGO"
 description: "Mango Network is a Layer 1 blockchain with Multi-VM Omnichain infrastructure, supporting MoveVM, EVM, and SVM, providing secure, modular, and high-performance Web3 infrastructure."
 mis-data-source: "coingecko" 
-last_updated: "2026-12-20T21:06:58.000Z"
+last_updated: "2026-12-21T04:05:59.000Z"
+# miscellaneous data source section
 coingecko_id: "mango-network"
-current_price: 0.00997646
-market_cap: 15860934
-market_cap_rank: 815
-fully_diluted_valuation: 99754302
+current_price: 0.00997927
+market_cap: 15864321
+market_cap_rank: 806
+fully_diluted_valuation: 99775601
 circulating_supply: 1590000000.0
 total_supply: 10000000000.0
 max_supply: 10000000000.0
 ath: 0.03417281
-ath_change_percentage: -70.80586
+ath_change_percentage: -70.79764
 ath_date: "2025-09-21T12:25:35.000Z"
 atl: 0.00501019
-atl_change_percentage: 99.12311
+atl_change_percentage: 99.17918
 atl_date: "2026-11-09T13:08:20.000Z"
 ---
 

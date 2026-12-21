@@ -14,21 +14,20 @@ website: "https://www.goldfinch.finance/"
 ticker: "GFI"
 description: "A decentralized credit protocol aiming to expand financial inclusion by enabling loans without collateral."
 mis-data-source: "coingecko"
-last_updated: "2026-12-20T21:06:58.000Z"
-# miscellaneous data source section
+last_updated: "2026-12-21T04:05:59.000Z"
 coingecko_id: "goldfinch"
-current_price: 0.00683722
-market_cap: 651195
-market_cap_rank: 3104
-fully_diluted_valuation: 781396
+current_price: 0.00677404
+market_cap: 645191
+market_cap_rank: 3102
+fully_diluted_valuation: 774191
 circulating_supply: 95242765.29565473
 total_supply: 114285714.0
 max_supply: 114285714.0
 ath: 32.94
-ath_change_percentage: -99.97924
+ath_change_percentage: -99.97943
 ath_date: "2022-01-11T13:23:15.000Z"
 atl: 0.00579631
-atl_change_percentage: 17.95803
+atl_change_percentage: 16.86801
 atl_date: "2026-12-19T00:47:30.000Z"
 ---
 
