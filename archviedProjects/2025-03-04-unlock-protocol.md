@@ -15,6 +15,7 @@ ticker: "UP"
 description: "A decentralized protocol for memberships, subscriptions, and ticketing onchain, enabling creators and developers to monetize access to their communities."
 mis-data-source: "coingecko"
 last_updated: "2026-12-01T03:39:35.000Z"
+# miscellaneous data source section
 coingecko_id: "unlockprotocoltoken"
 current_price: 1.061e-05
 market_cap: 5892.83
