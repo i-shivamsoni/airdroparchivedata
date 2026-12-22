@@ -13,21 +13,20 @@ website: "https://walletconnect.com"
 ticker: "WCT"
 description: "A decentralized communication protocol that connects wallets and dApps across multiple blockchain networks."
 mis-data-source: "coingecko"
-last_updated: "2026-12-22T13:30:43.000Z"
-# miscellaneous data source section
+last_updated: "2026-12-22T22:44:56.000Z"
 coingecko_id: "connect-token-wct"
-current_price: 0.02146632
-market_cap: 10855668
-market_cap_rank: 975
-fully_diluted_valuation: 21466320
+current_price: 0.02209083
+market_cap: 11171485
+market_cap_rank: 982
+fully_diluted_valuation: 22090825
 circulating_supply: 505706996.0
 total_supply: 1000000000.0
 max_supply: 1000000000.0
 ath: 1.34
-ath_change_percentage: -98.40203
+ath_change_percentage: -98.35554
 ath_date: "2025-05-30T23:55:32.000Z"
 atl: 0.0208833
-atl_change_percentage: 2.7918
+atl_change_percentage: 5.78226
 atl_date: "2026-12-16T18:35:10.000Z"
 ---
 

@@ -14,11 +14,10 @@ ticker: "OOGA"
 description: "A decentralized exchange on Berachain that rewards active traders and community members through a fee-based airdrop system, with special recognition for early testnet participants."
 mis-data-source: "coingecko"
 last_updated: "2026-12-17T19:51:13.000Z"
-# miscellaneous data source section
 coingecko_id: "ooga-booga"
 current_price: 0.00033667
 market_cap: 9546.71
-market_cap_rank: 9947
+market_cap_rank: 9981
 fully_diluted_valuation: 31461
 circulating_supply: 28356086.28547298
 total_supply: 93445625.71451032

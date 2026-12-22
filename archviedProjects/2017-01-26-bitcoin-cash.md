@@ -15,21 +15,20 @@ website: "https://bitcoincash.org"
 ticker: "BCH"
 description: "Bitcoin Cash (BCH) is a decentralized cryptocurrency that originated from a hard fork of Bitcoin (BTC) on August 1, 2017, with the goal of enabling faster and cheaper transactions."
 mis-data-source: "coingecko"
-last_updated: "2026-12-22T13:30:43.000Z"
-# miscellaneous data source section
+last_updated: "2026-12-22T22:44:56.000Z"
 coingecko_id: "bitcoin-cash"
-current_price: 176.94
-market_cap: 3562472842
+current_price: 186.6
+market_cap: 3757024763
 market_cap_rank: 22
-fully_diluted_valuation: 3562521500
-circulating_supply: 20133862.39665076
-total_supply: 20134137.39665076
+fully_diluted_valuation: 3757085992
+circulating_supply: 20133965.52165076
+total_supply: 20134293.64665076
 max_supply: 21000000.0
 ath: 3785.82
-ath_change_percentage: -95.32626
+ath_change_percentage: -95.07105
 ath_date: "2017-12-19T16:00:00.000Z"
 atl: 76.93
-atl_change_percentage: 129.98614
+atl_change_percentage: 142.54478
 atl_date: "2018-12-15T16:00:00.000Z"
 ---
 
