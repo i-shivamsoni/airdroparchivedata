@@ -13,20 +13,21 @@ website: "https://pudgypenguins.com/"
 ticker: "PENGU"
 description: "A popular NFT collection and ecosystem focused on Web3 and community-driven engagement, featuring digital collectibles, physical toys, and cross-chain initiatives."
 mis-data-source: "coingecko"
-last_updated: "2026-12-22T00:03:58.000Z"
+last_updated: "2026-12-22T13:30:43.000Z"
+# miscellaneous data source section
 coingecko_id: "pudgy-penguins"
-current_price: 0.00313793
-market_cap: 197255039
-market_cap_rank: 144
-fully_diluted_valuation: 240754963
-circulating_supply: 62860396090.0
-total_supply: 76722766494.0157
+current_price: 0.00308547
+market_cap: 180154563
+market_cap_rank: 149
+fully_diluted_valuation: 236725728
+circulating_supply: 58388061794.32666
+total_supply: 76722766434.60048
 max_supply: 88888888888.0
 ath: 0.068447
-ath_change_percentage: -95.41551
+ath_change_percentage: -95.49216
 ath_date: "2024-12-17T05:05:22.000Z"
 atl: 0.00292108
-atl_change_percentage: 7.42373
+atl_change_percentage: 5.62775
 atl_date: "2026-12-15T01:42:00.000Z"
 ---
 

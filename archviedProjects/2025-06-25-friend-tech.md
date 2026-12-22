@@ -14,7 +14,6 @@ ticker: "FRIEND"
 description: "Friend.tech is a decentralized social platform on Base, where users buy and sell 'keys' to access private chatrooms and exclusive content, with governance and ownership by the community."
 mis-data-source: "coingecko"
 last_updated: "2026-12-20T08:14:12.000Z"
-# miscellaneous data source section
 coingecko_id: "friend-tech"
 current_price: 0.00147732
 market_cap: 140176
