@@ -13,21 +13,20 @@ website: "https://bucketprotocol.io/"
 ticker: "BUT"
 description: "A next-generation Liquidity Layer on the Sui Network, allowing users to mint $BUCK stablecoin by locking assets as collateral, while unlocking opportunities for yield generation and leveraged liquidity."
 mis-data-source: "coingecko"
-last_updated: "2026-12-22T22:44:56.000Z"
-# miscellaneous data source section
+last_updated: "2026-12-23T00:32:11.000Z"
 coingecko_id: "bucket-token"
-current_price: 0.00025032
-market_cap: 105738
-market_cap_rank: 5331
-fully_diluted_valuation: 250319
+current_price: 0.00024511
+market_cap: 103540
+market_cap_rank: 5344
+fully_diluted_valuation: 245115
 circulating_supply: 422412117.06
 total_supply: 1000000000.0
 max_supply: 1000000000.0
 ath: 0.05549
-ath_change_percentage: -99.5489
+ath_change_percentage: -99.55827
 ath_date: "2025-05-25T00:22:10.000Z"
 atl: 0.00019464
-atl_change_percentage: 28.60641
+atl_change_percentage: 25.93282
 atl_date: "2026-11-18T16:21:00.000Z"
 ---
 
