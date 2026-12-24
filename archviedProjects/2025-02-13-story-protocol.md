@@ -14,21 +14,20 @@ website: "https://www.story.foundation"
 ticker: "IP"
 description: "Story Protocol is a decentralized intellectual property network that transforms IP into a programmable asset class for AI and Web3 applications."
 mis-data-source: "coingecko"
-last_updated: "2026-12-24T13:16:55.000Z"
-# miscellaneous data source section
+last_updated: "2026-12-24T22:29:56.000Z"
 coingecko_id: "story-2"
-current_price: 0.059676
-market_cap: 21660682
-market_cap_rank: 672
-fully_diluted_valuation: 61856019
-circulating_supply: 362954105.0
-total_supply: 1036481492.0
+current_price: 0.061579
+market_cap: 22347588
+market_cap_rank: 660
+fully_diluted_valuation: 63815443
+circulating_supply: 362972392.0
+total_supply: 1036498621.0
 max_supply: null
 ath: 14.78
-ath_change_percentage: -99.59631
+ath_change_percentage: -99.58344
 ath_date: "2025-09-21T13:07:34.000Z"
 atl: 0.0458737
-atl_change_percentage: 30.08829
+atl_change_percentage: 34.23538
 atl_date: "2026-12-05T15:58:30.000Z"
 ---
 

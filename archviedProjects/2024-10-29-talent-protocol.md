@@ -13,21 +13,20 @@ website: "https://talentprotocol.com"
 ticker: "TALENT"
 description: "A decentralized protocol designed to help crypto builders gain recognition and rewards based on verifiable reputation data."
 mis-data-source: "coingecko"
-last_updated: "2026-12-24T13:16:55.000Z"
-# miscellaneous data source section
+last_updated: "2026-12-24T22:29:56.000Z"
 coingecko_id: "talent-protocol"
-current_price: 5.959e-05
-market_cap: 16874.45
-market_cap_rank: 8689
-fully_diluted_valuation: 34842
+current_price: 5.848e-05
+market_cap: 16569.26
+market_cap_rank: 8747
+fully_diluted_valuation: 34211
 circulating_supply: 283272452.0
 total_supply: 584887788.7172114
 max_supply: 600000000.0
 ath: 0.151579
-ath_change_percentage: -99.96069
+ath_change_percentage: -99.96142
 ath_date: "2024-11-03T18:00:11.000Z"
 atl: 5.014e-05
-atl_change_percentage: 18.82988
+atl_change_percentage: 16.62366
 atl_date: "2026-12-16T16:38:10.000Z"
 ---
 

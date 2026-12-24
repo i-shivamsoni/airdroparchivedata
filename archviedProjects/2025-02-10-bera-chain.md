@@ -15,20 +15,21 @@ website: "https://berachain.com/"
 ticker: "BERA"
 description: ""
 mis-data-source: "coingecko"
-last_updated: "2026-12-24T13:16:55.000Z"
+last_updated: "2026-12-24T22:29:56.000Z"
+# miscellaneous data source section
 coingecko_id: "berachain-bera"
-current_price: 0.067097
-market_cap: 25624061
-market_cap_rank: 602
-fully_diluted_valuation: 38094796
-circulating_supply: 382072335.7447034
-total_supply: 568019557.9669256
+current_price: 0.068807
+market_cap: 26291856
+market_cap_rank: 584
+fully_diluted_valuation: 39086482
+circulating_supply: 382101817.37228143
+total_supply: 568047217.6796296
 max_supply: null
 ath: 14.83
-ath_change_percentage: -99.54747
+ath_change_percentage: -99.53594
 ath_date: "2025-02-06T06:16:01.000Z"
 atl: 0.055814
-atl_change_percentage: 20.21538
+atl_change_percentage: 23.27952
 atl_date: "2026-12-05T16:36:20.000Z"
 ---
 

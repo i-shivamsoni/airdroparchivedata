@@ -13,21 +13,20 @@ website: "https://pell.network/"
 ticker: "PELL"
 description: "Pell Network is an Omnichain Decentralized Validated Service (DVS) Network driven by BTC restaking, aiming to extend BTCFi into the cryptoeconomic security domain and fully unlock Bitcoin’s security potential."
 mis-data-source: "coingecko"
-last_updated: "2026-12-24T13:16:55.000Z"
-# miscellaneous data source section
+last_updated: "2026-12-24T22:29:56.000Z"
 coingecko_id: "pell-network-token"
-current_price: 0.00010691
-market_cap: 35923
-market_cap_rank: 7155
-fully_diluted_valuation: 224518
+current_price: 0.00010645
+market_cap: 35768
+market_cap_rank: 7173
+fully_diluted_valuation: 223552
 circulating_supply: 336000000.0
 total_supply: 2100000000.0
 max_supply: 2100000000.0
 ath: 0.02488985
-ath_change_percentage: -99.57045
+ath_change_percentage: -99.57232
 ath_date: "2025-03-14T17:01:31.000Z"
 atl: 9.988e-05
-atl_change_percentage: 7.04182
+atl_change_percentage: 6.5777
 atl_date: "2026-11-30T23:13:40.000Z"
 ---
 
