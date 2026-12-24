@@ -14,21 +14,20 @@ website: "https://ref.finance"
 ticker: "REF"
 description: "A decentralized finance (DeFi) platform built on NEAR Protocol, offering liquidity provision, swaps, and yield farming."
 mis-data-source: "coingecko"
-last_updated: "2026-12-24T04:57:42.000Z"
-# miscellaneous data source section
+last_updated: "2026-12-24T13:16:55.000Z"
 coingecko_id: "ref-finance"
-current_price: 0.03630651
-market_cap: 3485250
-market_cap_rank: 1667
-fully_diluted_valuation: 3630651
+current_price: 0.03700899
+market_cap: 3552681
+market_cap_rank: 1660
+fully_diluted_valuation: 3700895
 circulating_supply: 95995182.0
 total_supply: 100000000.0
 max_supply: null
 ath: 10.64
-ath_change_percentage: -99.65878
+ath_change_percentage: -99.65218
 ath_date: "2021-10-25T14:29:50.000Z"
 atl: 0.02986899
-atl_change_percentage: 21.55251
+atl_change_percentage: 23.90437
 atl_date: "2026-02-05T16:31:03.000Z"
 ---
 

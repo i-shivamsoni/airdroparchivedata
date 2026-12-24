@@ -15,10 +15,11 @@ ticker: "MON"
 description: "A social and gaming questing platform rewarding participants based on engagement, referrals, and gaming/social impact."
 mis-data-source: "coingecko"
 last_updated: "2026-12-24T01:22:16.000Z"
+# miscellaneous data source section
 coingecko_id: "mon-protocol"
 current_price: 0.00019003
 market_cap: 122947
-market_cap_rank: 5068
+market_cap_rank: 5095
 fully_diluted_valuation: 122947
 circulating_supply: 646985591.5548567
 total_supply: 646985591.62819
