@@ -13,21 +13,20 @@ website: "https://tornadocash.eth.link/"
 ticker: "TORN"
 description: "Tornado Cash is an open-source, non-custodial, decentralized cryptocurrency tumbler that enhances transaction privacy by mixing cryptocurrency funds."
 mis-data-source: "coingecko"
-last_updated: "2026-12-23T22:34:47.000Z"
-# miscellaneous data source section
+last_updated: "2026-12-24T04:57:42.000Z"
 coingecko_id: "tornado-cash"
-current_price: 3.85
-market_cap: 18316451
-market_cap_rank: 738
-fully_diluted_valuation: 38542655
-circulating_supply: 4752253.249331073
+current_price: 3.92
+market_cap: 18638415
+market_cap_rank: 730
+fully_diluted_valuation: 39228158
+circulating_supply: 4751283.561716878
 total_supply: 9999997.246815
 max_supply: 10000000.0
 ath: 436.16
-ath_change_percentage: -99.11632
+ath_change_percentage: -99.1006
 ath_date: "2021-02-13T05:43:13.000Z"
 atl: 1.29
-atl_change_percentage: 198.27627
+atl_change_percentage: 203.58128
 atl_date: "2023-12-08T18:50:48.000Z"
 ---
 
