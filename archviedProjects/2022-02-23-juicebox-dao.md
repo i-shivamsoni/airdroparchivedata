@@ -14,11 +14,10 @@ ticker: "JBX"
 description: "Juicebox is a protocol for community funding and DAO management, enabling projects to raise funds in a transparent and decentralized manner."
 mis-data-source: "coingecko"
 last_updated: "2026-12-24T16:24:33.000Z"
-# miscellaneous data source section
 coingecko_id: "juicebox"
 current_price: 4.485e-05
 market_cap: 81008
-market_cap_rank: 5771
+market_cap_rank: 5767
 fully_diluted_valuation: 88598
 circulating_supply: 1806003016.336084
 total_supply: 1975225000.518186
