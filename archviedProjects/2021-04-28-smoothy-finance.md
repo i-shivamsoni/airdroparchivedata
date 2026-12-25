@@ -14,20 +14,21 @@ website: "https://smoothy.finance"
 ticker: "SMTY"
 description: "A novel stablecoin swapping protocol supporting 20+ stablecoins in a single pool with low-cost, low-slippage swapping, and high liquidity provider (LP) rewards."
 mis-data-source: "coingecko"
-last_updated: "2026-12-25T04:45:51.000Z"
+last_updated: "2026-12-25T11:51:43.000Z"
+# miscellaneous data source section
 coingecko_id: "smoothy"
-current_price: 0.0050333
-market_cap: 460337
-market_cap_rank: 3447
-fully_diluted_valuation: 503330
+current_price: 0.00510291
+market_cap: 466704
+market_cap_rank: 3436
+fully_diluted_valuation: 510291
 circulating_supply: 91458333.0
 total_supply: 100000000.0
 max_supply: 100000000.0
 ath: 3.63
-ath_change_percentage: -99.86138
+ath_change_percentage: -99.85947
 ath_date: "2021-04-27T05:43:11.000Z"
 atl: 0.00018874
-atl_change_percentage: 2566.81968
+atl_change_percentage: 2603.70503
 atl_date: "2026-12-05T13:11:10.000Z"
 ---
 
