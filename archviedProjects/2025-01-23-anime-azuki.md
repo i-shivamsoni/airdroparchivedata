@@ -14,20 +14,21 @@ website: "https://www.anime.xyz/"
 ticker: "ANIME"
 description: "ANIME coin is the gas token for Animechain, an L3 blockchain using Arbitrum Orbit to enable gasless transactions. Backed by Azuki"
 mis-data-source: "coingecko"
-last_updated: "2026-12-26T12:28:51.000Z"
+last_updated: "2026-12-26T21:24:53.000Z"
+# miscellaneous data source section
 coingecko_id: "anime"
-current_price: 0.00205684
-market_cap: 11392003
-market_cap_rank: 972
-fully_diluted_valuation: 20568363
+current_price: 0.00203145
+market_cap: 11251373
+market_cap_rank: 976
+fully_diluted_valuation: 20314454
 circulating_supply: 5538604656.0
 total_supply: 10000000000.0
 max_supply: 10000000000.0
 ath: 0.186122
-ath_change_percentage: -98.8949
+ath_change_percentage: -98.90854
 ath_date: "2025-01-23T05:35:23.000Z"
 atl: 0.0016857
-atl_change_percentage: 22.017
+atl_change_percentage: 20.51074
 atl_date: "2026-12-04T23:10:30.000Z"
 ---
 
