@@ -14,21 +14,22 @@ website: "https://spectral.finance"
 ticker: "SPEC"
 description: "Spectral is a machine intelligence network enabling users to build on-chain AI agents and engage in an on-chain agent economy. It offers tools like Spectral Syntax and Nova, integrated via Inferchain, ensuring transparency and decentralization."
 mis-data-source: "coingecko"
-last_updated: "2026-12-26T02:22:40.000Z"
+last_updated: "2026-12-26T12:28:51.000Z"
+# miscellaneous data source section
 coingecko_id: "spectral"
-current_price: 0.00167848
-market_cap: 89220
-market_cap_rank: 5606
-fully_diluted_valuation: 167848
+current_price: 0.00155684
+market_cap: 82754
+market_cap_rank: 5729
+fully_diluted_valuation: 155684
 circulating_supply: 53155353.30902096
 total_supply: 100000000.0
 max_supply: 100000000.0
 ath: 18.48
-ath_change_percentage: -99.99092
+ath_change_percentage: -99.99157
 ath_date: "2024-11-29T22:25:35.000Z"
-atl: 0.00161428
-atl_change_percentage: 3.97707
-atl_date: "2026-12-21T14:56:20.000Z"
+atl: 0.00155549
+atl_change_percentage: 0.08686
+atl_date: "2026-12-26T12:23:30.000Z"
 ---
 
 ## Airdrop Details
