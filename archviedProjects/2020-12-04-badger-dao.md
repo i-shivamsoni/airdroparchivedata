@@ -14,21 +14,20 @@ website: "https://app.badger.com/"
 ticker: "BADGER"
 description: "A decentralized collective of builders supporting community-driven growth for Bitcoin across DeFi."
 mis-data-source: "coingecko"
-last_updated: "2026-12-25T22:29:55.000Z"
-# miscellaneous data source section
+last_updated: "2026-12-26T04:42:57.000Z"
 coingecko_id: "badger-dao"
-current_price: 0.180821
-market_cap: 3528361
-market_cap_rank: 1673
-fully_diluted_valuation: 3797983
+current_price: 0.182347
+market_cap: 3557446
+market_cap_rank: 1655
+fully_diluted_valuation: 3829290
 circulating_supply: 19509191.905449152
 total_supply: 21000000.0
 max_supply: 21000000.0
 ath: 89.08
-ath_change_percentage: -99.79701
+ath_change_percentage: -99.7953
 ath_date: "2021-02-08T17:03:21.000Z"
 atl: 0.114891
-atl_change_percentage: 57.38485
+atl_change_percentage: 58.71359
 atl_date: "2026-12-24T06:26:20.000Z"
 ---
 
