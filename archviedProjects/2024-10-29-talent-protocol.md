@@ -14,10 +14,11 @@ ticker: "TALENT"
 description: "A decentralized protocol designed to help crypto builders gain recognition and rewards based on verifiable reputation data."
 mis-data-source: "coingecko"
 last_updated: "2026-12-26T20:01:52.000Z"
+# miscellaneous data source section
 coingecko_id: "talent-protocol"
 current_price: 5.672e-05
 market_cap: 16066.41
-market_cap_rank: 8791
+market_cap_rank: 8792
 fully_diluted_valuation: 33173
 circulating_supply: 283272452.0
 total_supply: 584887788.7172114

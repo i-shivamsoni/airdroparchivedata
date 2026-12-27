@@ -13,20 +13,21 @@ website: "https://www.spaceandtime.io/"
 ticker: "SXT"
 description: "A decentralized database network that enables fast queries and tamper-proof analytics for onchain apps, using a sub-second ZK Coprocessor optimized for SQL to let smart contracts process data at scale."
 mis-data-source: "coingecko"
-last_updated: "2026-12-26T21:24:53.000Z"
+last_updated: "2026-12-27T04:29:53.000Z"
+# miscellaneous data source section
 coingecko_id: "space-and-time"
-current_price: 0.00660007
-market_cap: 30670499
-market_cap_rank: 514
-fully_diluted_valuation: 33000357
+current_price: 0.00658119
+market_cap: 30582770
+market_cap_rank: 517
+fully_diluted_valuation: 32905964
 circulating_supply: 4646994975.0265
 total_supply: 5000000000.0
 max_supply: 5000000000.0
 ath: 0.162092
-ath_change_percentage: -95.9282
+ath_change_percentage: -95.93985
 ath_date: "2025-05-08T05:07:41.000Z"
 atl: 0.00578767
-atl_change_percentage: 14.03673
+atl_change_percentage: 13.71054
 atl_date: "2026-12-16T16:38:40.000Z"
 ---
 
