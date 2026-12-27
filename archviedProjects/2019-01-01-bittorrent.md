@@ -14,21 +14,20 @@ website: "https://www.bittorrent.com"
 ticker: "BTT"
 description: "BitTorrent is a decentralized file-sharing protocol that enables efficient distribution of data using peer-to-peer technology. It leverages blockchain technology to incentivize users with BTT tokens for participating in the network."
 mis-data-source: "coingecko"
-last_updated: "2026-12-27T12:41:53.000Z"
-# miscellaneous data source section
+last_updated: "2026-12-27T21:53:50.000Z"
 coingecko_id: "bittorrent"
-current_price: 3.95282e-07
-market_cap: 382779106
-market_cap_rank: 104
-fully_diluted_valuation: 382779106
+current_price: 3.95072e-07
+market_cap: 382576522
+market_cap_rank: 103
+fully_diluted_valuation: 382576522
 circulating_supply: 968370461642604.1
 total_supply: 968370461642604.1
 max_supply: 990000000000000.0
 ath: 3.43e-06
-ath_change_percentage: -88.48025
+ath_change_percentage: -88.48635
 ath_date: "2022-01-20T20:00:31.000Z"
 atl: 2.55018e-07
-atl_change_percentage: 55.00122
+atl_change_percentage: 54.91919
 atl_date: "2026-08-15T13:30:30.000Z"
 ---
 
