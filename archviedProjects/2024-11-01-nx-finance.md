@@ -13,21 +13,20 @@ website: "Not Known"
 ticker: "NX"
 description: "A yield layer on Solana offering leveraged strategies for enhanced returns."
 mis-data-source: "coingecko"
-last_updated: "2026-12-27T04:29:53.000Z"
-# miscellaneous data source section
+last_updated: "2026-12-27T12:41:53.000Z"
 coingecko_id: "nx-token"
-current_price: 0.00130379
-market_cap: 129599
-market_cap_rank: 5019
-fully_diluted_valuation: 130379
+current_price: 0.0013139
+market_cap: 130604
+market_cap_rank: 5006
+fully_diluted_valuation: 131390
 circulating_supply: 99401736.69104545
 total_supply: 100000000.0
 max_supply: 100000000.0
 ath: 0.100419
-ath_change_percentage: -98.70166
+ath_change_percentage: -98.69159
 ath_date: "2025-01-18T21:05:52.000Z"
 atl: 0.00116057
-atl_change_percentage: 12.34006
+atl_change_percentage: 13.21117
 atl_date: "2026-12-16T18:16:00.000Z"
 ---
 

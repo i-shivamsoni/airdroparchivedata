@@ -16,20 +16,21 @@ website: "https://bouncebit.io"
 ticker: "BB"
 description: "BounceBit is building a BTC restaking infrastructure that provides a foundational layer for various restaking products, secured by regulated custody. The BounceBit chain operates as a standalone Layer 1 network with a dual-token PoS mechanism, leveraging native Bitcoin's security with full EVM compatibility."
 mis-data-source: "coingecko"
-last_updated: "2026-12-27T04:29:53.000Z"
+last_updated: "2026-12-27T12:41:53.000Z"
+# miscellaneous data source section
 coingecko_id: "bouncebit"
-current_price: 0.00339829
+current_price: 0.00341413
 market_cap: 0.0
 market_cap_rank: null
-fully_diluted_valuation: 7136414
+fully_diluted_valuation: 7169682
 circulating_supply: 0.0
 total_supply: 2100000000.0
 max_supply: 2100000000.0
 ath: 0.865772
-ath_change_percentage: -99.60748
+ath_change_percentage: -99.60565
 ath_date: "2024-06-05T16:10:33.000Z"
 atl: 0.00328676
-atl_change_percentage: 3.39328
+atl_change_percentage: 3.87527
 atl_date: "2026-12-04T23:09:30.000Z"
 ---
 
