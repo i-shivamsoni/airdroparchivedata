@@ -14,21 +14,20 @@ website: "https://rhea.finance"
 ticker: "RHEA"
 description: "A decentralized finance platform with a unique reputation-based reward system."
 mis-data-source: "coingecko"
-last_updated: "2026-12-28T04:54:58.000Z"
-# miscellaneous data source section
+last_updated: "2026-12-28T15:38:47.000Z"
 coingecko_id: "ref-finance"
-current_price: 0.03618345
-market_cap: 3473549
-market_cap_rank: 1664
-fully_diluted_valuation: 3618462
+current_price: 0.03496887
+market_cap: 3356843
+market_cap_rank: 1686
+fully_diluted_valuation: 3496887
 circulating_supply: 95995182.0
 total_supply: 100000000.0
 max_supply: null
 ath: 10.64
-ath_change_percentage: -99.65994
+ath_change_percentage: -99.67136
 ath_date: "2021-10-25T14:29:50.000Z"
 atl: 0.02986899
-atl_change_percentage: 21.14052
+atl_change_percentage: 17.07415
 atl_date: "2026-02-05T16:31:03.000Z"
 ---
 

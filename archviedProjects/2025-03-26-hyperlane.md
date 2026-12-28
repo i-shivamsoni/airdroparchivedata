@@ -14,20 +14,21 @@ website: "https://hyperlane.xyz"
 ticker: "HYPER"
 description: "Hyperlane is a permissionless interoperability protocol enabling open, secure, and customizable cross-chain messaging and bridging across 140+ blockchains."
 mis-data-source: "coingecko"
-last_updated: "2026-12-28T04:54:58.000Z"
+last_updated: "2026-12-28T15:38:47.000Z"
+# miscellaneous data source section
 coingecko_id: "hyperlane"
-current_price: 0.03320179
-market_cap: 11205243
-market_cap_rank: 973
-fully_diluted_valuation: 26883164
+current_price: 0.03385167
+market_cap: 11447755
+market_cap_rank: 966
+fully_diluted_valuation: 27464987
 circulating_supply: 338174017.0
 total_supply: 811333336.9999999
 max_supply: 1000000000.0
 ath: 0.664052
-ath_change_percentage: -95.00012
+ath_change_percentage: -94.90226
 ath_date: "2025-07-10T16:21:55.000Z"
 atl: 0.02806823
-atl_change_percentage: 18.28959
+atl_change_percentage: 20.60493
 atl_date: "2026-12-05T16:26:40.000Z"
 ---
 
