@@ -13,20 +13,21 @@ website: "https://crypto.com/en/product-news/lion-everything-you-need-to-know"
 ticker: "LION"
 description: "$LION is the core utility token of the Loaded Lions ecosystem, unlocking new opportunities and engagement for holders. It will be used for ecosystem activities, rewards, and more."
 mis-data-source: "coingecko"
-last_updated: "2026-12-27T21:53:50.000Z"
+last_updated: "2026-12-28T04:54:58.000Z"
+# miscellaneous data source section
 coingecko_id: "loaded-lions"
-current_price: 0.00068634
-market_cap: 21056809
-market_cap_rank: 676
-fully_diluted_valuation: 68633671
+current_price: 0.00067178
+market_cap: 20610199
+market_cap_rank: 678
+fully_diluted_valuation: 67177965
 circulating_supply: 30679998811.40791
 total_supply: 100000000000.0
 max_supply: 100000000000.0
 ath: 0.03159196
-ath_change_percentage: -97.8275
+ath_change_percentage: -97.87356
 ath_date: "2025-08-27T18:22:49.000Z"
 atl: 0.00062381
-atl_change_percentage: 10.02375
+atl_change_percentage: 7.69078
 atl_date: "2026-12-05T13:24:50.000Z"
 ---
 

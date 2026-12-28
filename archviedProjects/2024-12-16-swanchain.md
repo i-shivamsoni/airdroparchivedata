@@ -16,11 +16,10 @@ ticker: "SWAN"
 description: "A full toolset AI blockchain infrastructure accelerating AI adoption by merging Web3 with AI, providing comprehensive solutions across storage, computing, bandwidth, and payments."
 mis-data-source: "coingecko"
 last_updated: "2026-12-27T08:52:09.000Z"
-# miscellaneous data source section
 coingecko_id: "swan-chain"
 current_price: 0.00027502
 market_cap: 108462
-market_cap_rank: 5291
+market_cap_rank: 5266
 fully_diluted_valuation: 275016
 circulating_supply: 394386029.35313785
 total_supply: 1000000000.0
