@@ -13,20 +13,21 @@ website: "https://listadao.org"
 ticker: "LISTA"
 description: "Lista DAO is a decentralized autonomous organization focusing on creating a comprehensive DeFi ecosystem."
 mis-data-source: "coingecko"
-last_updated: "2026-12-29T01:29:44.000Z"
+last_updated: "2026-12-29T14:34:56.000Z"
+# miscellaneous data source section
 coingecko_id: "lista"
-current_price: 0.082429
-market_cap: 35448083
-market_cap_rank: 465
-fully_diluted_valuation: 65579559
+current_price: 0.081707
+market_cap: 35126284
+market_cap_rank: 469
+fully_diluted_valuation: 64984225
 circulating_supply: 430043902.1524549
 total_supply: 795588563.1467351
 max_supply: 1000000000.0
 ath: 0.842842
-ath_change_percentage: -90.22012
+ath_change_percentage: -90.30575
 ath_date: "2024-06-20T22:42:43.000Z"
 atl: 0.04363388
-atl_change_percentage: 88.91052
+atl_change_percentage: 87.25638
 atl_date: "2026-07-25T03:18:00.000Z"
 ---
 

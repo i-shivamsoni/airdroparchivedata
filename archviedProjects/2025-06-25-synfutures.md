@@ -14,20 +14,21 @@ website: "https://www.synfutures.com/"
 ticker: "F"
 description: "SynFutures is a decentralized protocol for perpetual futures, enabling users to trade any asset and create arbitrary futures contracts, with a unified AMM and on-chain order book model."
 mis-data-source: "coingecko"
-last_updated: "2026-12-29T01:29:44.000Z"
+last_updated: "2026-12-29T14:34:56.000Z"
+# miscellaneous data source section
 coingecko_id: "synfutures"
-current_price: 0.00177619
-market_cap: 9714574
-market_cap_rank: 1056
-fully_diluted_valuation: 17761922
+current_price: 0.00179064
+market_cap: 9794544
+market_cap_rank: 1052
+fully_diluted_valuation: 17908137
 circulating_supply: 5469326249.0
 total_supply: 10000000000.0
 max_supply: 10000000000.0
 ath: 0.192309
-ath_change_percentage: -99.07638
+ath_change_percentage: -99.06887
 ath_date: "2024-12-06T02:07:33.000Z"
 atl: 0.00161005
-atl_change_percentage: 10.31938
+atl_change_percentage: 11.21687
 atl_date: "2026-12-05T13:09:20.000Z"
 ---
 

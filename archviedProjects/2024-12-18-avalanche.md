@@ -16,20 +16,21 @@ website: "https://avax.network"
 ticker: "AVAX"
 description: "The Avalanche Foundation is a non-profit entity that fosters the advancement and growth of the Avalanche platform for the world."
 mis-data-source: "coingecko"
-last_updated: "2026-12-29T01:29:44.000Z"
+last_updated: "2026-12-29T14:34:56.000Z"
+# miscellaneous data source section
 coingecko_id: "avalanche-2"
-current_price: 5.63
-market_cap: 2516518349
+current_price: 5.6
+market_cap: 2503476525
 market_cap_rank: 32
-fully_diluted_valuation: 2657235754
-circulating_supply: 447122317.61949897
-total_supply: 472124278.09313357
+fully_diluted_valuation: 2643463984
+circulating_supply: 447125037.5374651
+total_supply: 472127028.64981073
 max_supply: 720000000.0
 ath: 144.96
-ath_change_percentage: -96.11746
+ath_change_percentage: -96.13514
 ath_date: "2021-11-21T06:18:56.000Z"
 atl: 2.8
-atl_change_percentage: 100.92974
+atl_change_percentage: 100.01491
 atl_date: "2020-12-31T05:15:21.000Z"
 ---
 
