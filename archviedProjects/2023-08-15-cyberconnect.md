@@ -15,20 +15,21 @@ website: "https://cyber.co"
 ticker: "CYBER"
 description: "A decentralized web3 social network that enables users to own their digital identities, content, connections, and interactions."
 mis-data-source: "coingecko"
-last_updated: "2026-12-29T23:06:49.000Z"
+last_updated: "2026-12-30T05:03:49.000Z"
+# miscellaneous data source section
 coingecko_id: "cyberconnect"
-current_price: 0.150593
-market_cap: 9197436
-market_cap_rank: 1083
-fully_diluted_valuation: 15059314
+current_price: 0.153462
+market_cap: 9372648
+market_cap_rank: 1069
+fully_diluted_valuation: 15346195
 circulating_supply: 61074734.21333333
 total_supply: 100000000.0
 max_supply: 100000000.0
 ath: 15.79
-ath_change_percentage: -99.04615
+ath_change_percentage: -99.02798
 ath_date: "2023-09-01T14:25:07.000Z"
 atl: 0.144556
-atl_change_percentage: 4.17636
+atl_change_percentage: 6.16093
 atl_date: "2026-12-22T17:28:20.000Z"
 ---
 
