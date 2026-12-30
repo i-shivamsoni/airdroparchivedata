@@ -14,20 +14,21 @@ website: "https://across.to/"
 ticker: "ACX"
 description: "Across is the fastest, cheapest, and most secure cross-chain bridge for Ethereum, Arbitrum, Optimism, Polygon, and other Layer 1 and Layer 2 networks."
 mis-data-source: "coingecko"
-last_updated: "2026-12-30T05:03:49.000Z"
+last_updated: "2026-12-30T13:41:52.000Z"
+# miscellaneous data source section
 coingecko_id: "across-protocol"
-current_price: 0.04088034
-market_cap: 28806645
-market_cap_rank: 542
-fully_diluted_valuation: 40880341
+current_price: 0.04078654
+market_cap: 28740549
+market_cap_rank: 539
+fully_diluted_valuation: 40786543
 circulating_supply: 704657633.0
 total_supply: 1000000000.0
 max_supply: 1000000000.0
 ath: 1.69
-ath_change_percentage: -97.57931
+ath_change_percentage: -97.58487
 ath_date: "2024-12-06T05:25:33.000Z"
 atl: 0.03124001
-atl_change_percentage: 30.85891
+atl_change_percentage: 30.55866
 atl_date: "2026-02-28T02:10:18.000Z"
 ---
 
