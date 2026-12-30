@@ -14,10 +14,11 @@ ticker: "ZEX"
 description: "A decentralized options trading platform built on Solana, offering traders a high-performance DeFi derivatives experience."
 mis-data-source: "coingecko"
 last_updated: "2026-12-30T04:49:23.000Z"
+# miscellaneous data source section
 coingecko_id: "zeta"
 current_price: 0.00017618
 market_cap: 33079
-market_cap_rank: 7273
+market_cap_rank: 7274
 fully_diluted_valuation: 176174
 circulating_supply: 187762420.733989
 total_supply: 999990305.102105
