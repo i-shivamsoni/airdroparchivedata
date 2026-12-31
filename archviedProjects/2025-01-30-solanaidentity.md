@@ -14,11 +14,10 @@ ticker: "SOLID"
 description: "A decentralized identity system built on Solana that rewards users based on their on-chain activity."
 mis-data-source: "coingecko"
 last_updated: "2026-12-30T00:56:03.000Z"
-# miscellaneous data source section
 coingecko_id: "solid"
 current_price: 4.307e-05
 market_cap: 31618
-market_cap_rank: 7359
+market_cap_rank: 7397
 fully_diluted_valuation: 11293.15
 circulating_supply: 734142676.6937846
 total_supply: 262215791.61595395
