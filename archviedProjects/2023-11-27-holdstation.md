@@ -13,21 +13,20 @@ website: "https://holdstation.com"
 ticker: "HOLD"
 description: "A Web3 smart contract wallet focused on future trading, self-custodianship, and user privacy."
 mis-data-source: "coingecko"
-last_updated: "2027-01-01T05:30:54.000Z"
-# miscellaneous data source section
+last_updated: "2027-01-01T14:31:51.000Z"
 coingecko_id: "holdstation"
-current_price: 0.080564
+current_price: 0.080478
 market_cap: 0.0
 market_cap_rank: null
-fully_diluted_valuation: 2416933
+fully_diluted_valuation: 2414354
 circulating_supply: 0.0
 total_supply: 30000000.0
 max_supply: 30000000.0
 ath: 7.49
-ath_change_percentage: -98.92367
+ath_change_percentage: -98.92482
 ath_date: "2024-03-25T20:35:08.000Z"
 atl: 0.070737
-atl_change_percentage: 13.89353
+atl_change_percentage: 13.77203
 atl_date: "2026-12-12T12:52:40.000Z"
 ---
 
