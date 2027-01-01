@@ -13,20 +13,21 @@ website: "https://www.walrus.xyz/"
 ticker: "WAL"
 description: "A decentralized storage network built on the Sui blockchain, aiming to provide secure, efficient, and decentralized data storage solutions."
 mis-data-source: "coingecko"
-last_updated: "2026-12-31T23:09:47.000Z"
+last_updated: "2027-01-01T05:30:54.000Z"
+# miscellaneous data source section
 coingecko_id: "walrus-2"
-current_price: 0.01875806
-market_cap: 51103994
-market_cap_rank: 360
-fully_diluted_valuation: 93790308
+current_price: 0.01861622
+market_cap: 50719150
+market_cap_rank: 366
+fully_diluted_valuation: 93084010
 circulating_supply: 2724375000.0
 total_supply: 5000000000.0
 max_supply: 5000000000.0
 ath: 0.759179
-ath_change_percentage: -97.52916
+ath_change_percentage: -97.54785
 ath_date: "2025-05-14T00:10:39.000Z"
 atl: 0.0172031
-atl_change_percentage: 9.03886
+atl_change_percentage: 8.21438
 atl_date: "2026-12-16T16:36:30.000Z"
 ---
 
