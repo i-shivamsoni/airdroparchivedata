@@ -14,20 +14,21 @@ website: "https://magic.store"
 ticker: "SQR"
 description: "A Web3 app store that simplifies crypto adoption by providing a unified platform for decentralized applications."
 mis-data-source: "coingecko"
-last_updated: "2027-01-02T04:56:49.000Z"
+last_updated: "2027-01-02T13:02:52.000Z"
+# miscellaneous data source section
 coingecko_id: "magic-square"
-current_price: 5.889e-05
-market_cap: 47954
-market_cap_rank: 6556
-fully_diluted_valuation: 55930
+current_price: 5.898e-05
+market_cap: 48067
+market_cap_rank: 6537
+fully_diluted_valuation: 56061
 circulating_supply: 814255546.828825
 total_supply: 949675236.9264408
 max_supply: 1000000000.0
 ath: 0.775708
-ath_change_percentage: -99.99241
+ath_change_percentage: -99.9924
 ath_date: "2024-01-17T20:01:02.000Z"
 atl: 5.471e-05
-atl_change_percentage: 7.65142
+atl_change_percentage: 7.81646
 atl_date: "2026-12-24T03:52:20.000Z"
 ---
 

@@ -14,10 +14,11 @@ ticker: "GS"
 description: "GammaSwap is a decentralized protocol that enables users to borrow liquidity from any Automated Market Maker (AMM) pool, allowing traders to speculate on volatility directionally or through straddles on any asset."
 mis-data-source: "coingecko"
 last_updated: "2027-01-02T02:26:49.000Z"
+# miscellaneous data source section
 coingecko_id: "gammaswap"
 current_price: 0.001228
 market_cap: 540635
-market_cap_rank: 3209
+market_cap_rank: 3191
 fully_diluted_valuation: 1964805
 circulating_supply: 440255220.0395352
 total_supply: 1600000000.0
