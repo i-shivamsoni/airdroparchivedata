@@ -15,14 +15,13 @@ ticker: "ZETA"
 description: "ZetaChain is an omnichain blockchain that enables interoperability across multiple blockchains, allowing developers to build truly interoperable dApps."
 mis-data-source: "coingecko"
 last_updated: "2027-01-01T00:04:51.000Z"
-# miscellaneous data source section
 coingecko_id: "zeta"
 current_price: 0.00013984
 market_cap: 26257
-market_cap_rank: 7719
+market_cap_rank: 7697
 fully_diluted_valuation: 139843
 circulating_supply: 187762419.31091
-total_supply: 999990298.849021
+total_supply: 999990297.539021
 max_supply: 999999999.0
 ath: 0.307774
 ath_change_percentage: -99.95456

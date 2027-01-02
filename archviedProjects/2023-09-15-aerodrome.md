@@ -13,21 +13,20 @@ website: "https://www.aerodrome.finance/ Known"
 ticker: "AERO"
 description: "Aerodrome Finance is set to launch on Base with approximately 20 partners, positioning itself as the ecosystem's premier liquidity engine and hub. Built on the advanced Velodrome v2 technology stack, Aerodrome aims to provide features such as concentrated liquidity, automated voting, and a built-in veNFT Marketplace."
 mis-data-source: "coingecko"
-last_updated: "2027-01-01T23:15:54.000Z"
-# miscellaneous data source section
+last_updated: "2027-01-02T04:56:49.000Z"
 coingecko_id: "aerodrome-finance"
-current_price: 0.385358
-market_cap: 68262269
-market_cap_rank: 295
-fully_diluted_valuation: 1039154421
-circulating_supply: 177137896.14853096
-total_supply: 2696564749.6004996
+current_price: 0.373253
+market_cap: 66117320
+market_cap_rank: 298
+fully_diluted_valuation: 1006500228
+circulating_supply: 177138218.04187012
+total_supply: 2696565071.493839
 max_supply: null
 ath: 2.32
-ath_change_percentage: -83.36778
+ath_change_percentage: -83.89024
 ath_date: "2024-12-07T06:00:38.000Z"
 atl: 1.861e-05
-atl_change_percentage: 2070607.66172
+atl_change_percentage: 2005560.77521
 atl_date: "2023-10-16T17:23:50.000Z"
 ---
 

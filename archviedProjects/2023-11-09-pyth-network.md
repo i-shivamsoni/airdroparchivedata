@@ -14,20 +14,21 @@ website: "https://www.pyth.network"
 ticker: "PYTH"
 description: "A cross-chain oracle network providing real-time price feeds for DeFi and Web3 applications."
 mis-data-source: "coingecko"
-last_updated: "2027-01-01T23:15:54.000Z"
+last_updated: "2027-01-02T04:56:49.000Z"
+# miscellaneous data source section
 coingecko_id: "pyth-network"
-current_price: 0.03758009
-market_cap: 295872267
-market_cap_rank: 116
-fully_diluted_valuation: 375712834
-circulating_supply: 7874957668.189408
+current_price: 0.03681227
+market_cap: 289895106
+market_cap_rank: 117
+fully_diluted_valuation: 368122749
+circulating_supply: 7874957668.068588
 total_supply: 10000000000.0
 max_supply: 10000000000.0
 ath: 1.2
-ath_change_percentage: -96.85882
+ath_change_percentage: -96.923
 ath_date: "2024-03-15T23:01:15.000Z"
 atl: 0.02953453
-atl_change_percentage: 27.24119
+atl_change_percentage: 24.64148
 atl_date: "2026-06-06T05:03:00.000Z"
 ---
 
